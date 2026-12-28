@@ -1,0 +1,14 @@
+{
+  "name": "know-tools",
+  "description": "How to use KNIPEX hand tools correctly, for people and AI agents.",
+  "private": true,
+  "license": "AGPL-3.0-only AND CC-BY-SA-4.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "serve": "python3 -m http.server 8153 --directory site",
+    "test": "node --test test/*.test.mjs"
+  }
+}

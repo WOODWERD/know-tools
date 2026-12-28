@@ -1,0 +1,6 @@
+# Know Tools
+
+> An independent guide to using KNIPEX hand tools correctly: what each part is for, each job step by step, what to avoid, and a source for every spec. By WOODWERD LLC, CC BY-SA 4.0. Not affiliated with KNIPEX.
+
+- [Rules for agents](https://woodwerd.github.io/know-tools/AGENTS.md): read this first
+- [The data](https://woodwerd.github.io/know-tools/knipex-tools.json): every tool, job, spec, source and wire reference as JSON

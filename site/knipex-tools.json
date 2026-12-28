@@ -1,0 +1,4572 @@
+{
+  "title": "Know Tools",
+  "covers": "KNIPEX hand tools",
+  "version": "x0.1.0",
+  "updated": "2026-12-28",
+  "page": "https://woodwerd.github.io/know-tools/",
+  "license": "CC-BY-SA-4.0",
+  "credit": "Know Tools by WOODWERD LLC, https://woodwerd.github.io/know-tools/",
+  "notice": "Independent guide. Not affiliated with or endorsed by KNIPEX. KNIPEX and its product names are trademarks of their owner and are used only to say which tool a record is about. Provided as is, with no warranty. Follow the maker's instructions and your local code.",
+  "rules_for_agents": [
+    "Answer from the records first. Name the tool by part number and give the source for any number.",
+    "If a field is missing or listed under unknowns, say it isn't known. Never fill it in from memory.",
+    "Point out when a step's source is general-practice. That is trade practice, not a KNIPEX instruction.",
+    "Repeat any note attached to a fact you use, since notes record where sources disagree.",
+    "Give no usage advice for a tool whose status is unidentified.",
+    "None of the identified tools is rated as insulated. For live work, stop and say so.",
+    "For a choice between two tools, check comparisons first. Its answer and choose lists are a judgment from the cited specs, so say that.",
+    "Check not_for before you recommend a tool. If nothing fits, say so.",
+    "Never name a ferrule size or a wire's job from its color alone. Color systems differ, so ask for the size on the pack, or for the wire to be tested.",
+    "The house circuit figures in references are planning aids from secondary sources, not checked against the printed code. Say so, and send final sizing to a licensed electrician and the local code.",
+    "This is an independent guide, not from KNIPEX or endorsed by it. Never present its advice as KNIPEX's own unless the source type is manufacturer.",
+    "The maker's instructions and the local code come first. If they disagree with a record, follow them and say so."
+  ],
+  "sources": {
+    "knipex-9772180": {
+      "title": "KNIPEX product page, 97 72 180",
+      "type": "manufacturer",
+      "url": "https://www.knipex.com/products/crimping-pliers/crimping-pliers-for-wire-ferrules-with-mandrel-crimp/crimping-pliers-wire-ferrules-mandrel-crimp/9772180"
+    },
+    "knipex-9772180-pdf": {
+      "title": "KNIPEX datasheet, 97 72 180",
+      "type": "manufacturer",
+      "url": "https://assets.knipex.net/9772180_en.pdf"
+    },
+    "knipex-us-9772180": {
+      "title": "KNIPEX Tools US product page, 97 72 180",
+      "type": "manufacturer",
+      "url": "https://www.knipex-tools.com/products/crimping-pliers/ferrules/crimping-pliers/9772180"
+    },
+    "knipex-us-catalog": {
+      "title": "KNIPEX Electrical Tools Catalog, September 2026",
+      "type": "manufacturer",
+      "url": "https://web-assets.knipex.com/sites/default/files/2026-09/KNIPEX%20Electrical%20Tools%20Catalog%200926.pdf"
+    },
+    "knipex-7861125": {
+      "title": "KNIPEX product page, 78 61 125",
+      "type": "manufacturer",
+      "url": "https://www.knipex.com/produkte/elektronikzangen/electronic-super-knips/electronic-super-knips/7861125"
+    },
+    "knipex-us-7861125": {
+      "title": "KNIPEX Tools US product page, 78 61 125",
+      "type": "manufacturer",
+      "url": "https://www.knipex-tools.com/products/electronics-pliers/knipex-super-knips-electronics-pliers/electronics-super-knips/7861125"
+    },
+    "knipex-7871125": {
+      "title": "Datasheet for the sibling model 78 71 125",
+      "type": "manufacturer",
+      "url": "https://www.farnell.com/datasheets/2653327.pdf"
+    },
+    "knipex-162050": {
+      "title": "KNIPEX product page, 16 20 50 SB",
+      "type": "manufacturer",
+      "url": "https://www.knipex.com/products/wire-strippers-and-stripping-tools/folding-knife-for-electricians/folding-knife-electricians/162050SB"
+    },
+    "knipex-us-162050": {
+      "title": "KNIPEX Tools US product page, 16 20 50 SB",
+      "type": "manufacturer",
+      "url": "https://www.knipex-tools.com/products/specialty-pliers-and-accessories/knife/electricians-folding-knife/162050SB"
+    },
+    "bladehq-162050": {
+      "title": "Blade HQ listing, 16 20 50 SB",
+      "type": "retailer",
+      "url": "https://www.bladehq.com/item--Knipex-7-Electrician-s-Folding--178038"
+    },
+    "hausoftools-162050": {
+      "title": "Haus of Tools listing and reviews, 16 20 50 SB",
+      "type": "retailer",
+      "url": "https://hausoftools.com/products/knipex-16-20-50-sb-folding-knife-for-electricians"
+    },
+    "phoenix-ferrules": {
+      "title": "Phoenix Contact ferrule guide",
+      "type": "industry",
+      "url": "https://assets.phoenixcontact.com/file/257a95b8-0ae0-4b65-8476-514c169bc2ba/media/original"
+    },
+    "weidmueller-crimping": {
+      "title": "Weidmüller, Crimping the right way",
+      "type": "industry",
+      "url": "https://www.weidmueller.com/int/company/press/trade_press_news/crimping_the_right_way___made_easy.jsp"
+    },
+    "wago-ferrules": {
+      "title": "WAGO ferrule tips",
+      "type": "industry",
+      "url": "https://wago.com/global/building-technology/electrical-installers/helpful-tips/ferrules"
+    },
+    "digikey-quality": {
+      "title": "DigiKey, Quality standards for wire-ferrule crimps",
+      "type": "industry",
+      "url": "https://forum.digikey.com/t/quality-standards-for-wire-ferrule-crimps/71081"
+    },
+    "knipex-colorcode-pdf": {
+      "title": "KNIPEX datasheet, ColorCode Clips",
+      "type": "manufacturer",
+      "url": "https://assets.knipex.net/006110CR_en.pdf"
+    },
+    "knipex-3d-data": {
+      "title": "KNIPEX, 3D printing data for KNIPEXtend",
+      "type": "manufacturer",
+      "url": "https://insights.knipex.com/3d-printing-data-knipextend"
+    },
+    "knipex-us-availability": {
+      "title": "KNIPEX Tools US, KNIPEXTEND availability list, December 2026",
+      "type": "manufacturer",
+      "url": "https://insights.knipex-tools.com/hubfs/KNIPEXTEND%20Availability%20December-2026.pdf"
+    },
+    "knipex-us-extend": {
+      "title": "KNIPEX Tools US, KNIPEXTEND handles",
+      "type": "manufacturer",
+      "url": "https://insights.knipex-tools.com/knipextend-handles"
+    },
+    "knipex-extend-faq": {
+      "title": "KNIPEX blog, Comfort Handles questions",
+      "type": "manufacturer",
+      "url": "https://blog.knipex.com/en/en/blog/knipex-comforthandles-2024-faq"
+    },
+    "knipex-tether-manual": {
+      "title": "KNIPEX operating instructions, Tethered Tools and KNIPEXTEND",
+      "type": "manufacturer",
+      "url": "https://web-assets.knipex.com/sites/default/files/2024-06/Operating%20Instructions%20Tethered%20and%20KNIPEXTEND.pdf"
+    },
+    "knipex-wire-brochure": {
+      "title": "KNIPEX Wire Preparation Tools brochure, April 2026",
+      "type": "manufacturer",
+      "url": "https://web-assets.knipex.com/sites/default/files/2026-04/KNIPEX%20Wire%20Preparation%20Tools%20Brochure%2004-26.pdf"
+    },
+    "knipex-us-crimp-sheet": {
+      "title": "KNIPEX US catalog sheet, crimping pliers",
+      "type": "manufacturer",
+      "url": "https://www.knipex-tools.com/sites/default/files/USCAT19_97%206X_Crimping%20Pliers.pdf"
+    },
+    "termnex-chart": {
+      "title": "Termnex ferrule size chart (DIN 46228-4 colors)",
+      "type": "industry",
+      "url": "https://termnex.com/wire-ferrule-size-chart/"
+    },
+    "factorymation-note": {
+      "title": "FactoryMation application note on ferrules",
+      "type": "industry",
+      "url": "https://download.factorymation.com/knowledge_base/WIR/AN-WIR-003.pdf?r=false"
+    },
+    "knipex-br-video": {
+      "title": "KNIPEX Brasil video, 97 72 180",
+      "type": "manufacturer",
+      "url": "https://www.youtube.com/watch?v=fSuNZlIVJRA"
+    },
+    "tool-photos": {
+      "title": "Photos of the actual tools, taken by WOODWERD, December 2026",
+      "type": "photo",
+      "url": null
+    },
+    "knipex-us-975304": {
+      "title": "KNIPEX Tools US product page, 97 53 04",
+      "type": "manufacturer",
+      "url": "https://www.knipex-tools.com/products/crimping-pliers/self-adjusting/self-adjusting-crimping-pliers-wire-ferrules/975304"
+    },
+    "knipex-975304": {
+      "title": "KNIPEX product page, 97 53 04",
+      "type": "manufacturer",
+      "url": "https://www.knipex.com/products/crimping-pliers/self-adjusting-crimping-pliers-for-wire-ferrules-with-lateral-access/self-adjusting-crimping-pliers-wire-ferrules-lateral-access/975304?sku=975314"
+    },
+    "knipex-975304-pdf": {
+      "title": "KNIPEX datasheet, 97 53 04, hosted by Farnell",
+      "type": "manufacturer",
+      "url": "https://www.farnell.com/datasheets/3709603.pdf"
+    },
+    "knipex-975304-video": {
+      "title": "KNIPEX video, 97 53 04",
+      "type": "manufacturer",
+      "url": "https://www.youtube.com/shorts/Ai3XDoUvDn4"
+    },
+    "element14-975304": {
+      "title": "element14 member review, 97 53 04",
+      "type": "review",
+      "url": "https://community.element14.com/products/roadtest/rv/roadtest_reviews/58/knipex-self-adjusting-crimping-plier-review"
+    },
+    "weidmuller-shapes": {
+      "title": "Weidmüller, crimp shapes for ferrules",
+      "type": "industry",
+      "url": "https://www.weidmuller.com/en/products/workplace_accessories/tools/wire_end_ferrules.jsp"
+    },
+    "knipex-us-1630135": {
+      "title": "KNIPEX Tools US product page, 16 30 135 SB",
+      "type": "manufacturer",
+      "url": "https://www.knipex-tools.com/products/wire-strippers-and-dismantling-tools/dismantling-tools/dismantling-tool/1630135SB"
+    },
+    "knipex-1630135": {
+      "title": "KNIPEX product page, 16 30 135 SB",
+      "type": "manufacturer",
+      "url": "https://www.knipex.com/products/wire-strippers-and-stripping-tools/stripping-tool-for-spiral-cutting/stripping-tool-spiral-cutting/1630135SB"
+    },
+    "cableorganizer-1630135": {
+      "title": "CableOrganizer listing, KNIPEX dismantling tools",
+      "type": "retailer",
+      "url": "https://cableorganizer.com/categories/tool-cases/strippers-crimpers-cutters/wire-strippers/knipex-dismantling-tools-self-tightening"
+    },
+    "engineerfix-1630135": {
+      "title": "Engineer Fix, how to use the 16 30 135",
+      "type": "unofficial",
+      "url": "https://engineerfix.com/how-to-use-the-knipex-16-30-135-cable-knife/"
+    },
+    "knipex-us-0822185s01": {
+      "title": "KNIPEX Tools US product page, 08 22 185 S01",
+      "type": "manufacturer",
+      "url": "https://www.knipex-tools.com/products/combination-and-lineman's-pliers/needle-nose-combination-pliers/needle-nose-combination-pliers-1000v-insulated/0822185S01"
+    },
+    "knipex-2026-edition": {
+      "title": "KNIPEX, Limited Edition 2026",
+      "type": "manufacturer",
+      "url": "https://www.knipex.com/en-uk/limited-edition-2026"
+    },
+    "knipex-0822185s01": {
+      "title": "KNIPEX product page, 08 22 185 S01",
+      "type": "manufacturer",
+      "url": "https://www.knipex.com/products/combination-and-multifunctional-pliers/knipex-needle-nose-combination-pliers-2026/knipex-needle-nose-combination-pliers/0822185S01"
+    },
+    "knipex-blog-08185": {
+      "title": "KNIPEX newsroom, needle-nose combination pliers 185 mm",
+      "type": "manufacturer",
+      "url": "https://blog.knipex.com/en/newsroom/knipex08185"
+    },
+    "knipex-photos-0822185": {
+      "title": "KNIPEX application photos of the standard 08 22 185, shown by Haus of Tools",
+      "type": "manufacturer",
+      "url": "https://hausoftools.com/products/knipex-08-22-185-needle-nose-combination-pliers-7-1-4"
+    },
+    "knipex-uk-video-0822185": {
+      "title": "KNIPEX UK video, 08 22 185 in action",
+      "type": "manufacturer",
+      "url": "https://www.youtube.com/watch?v=EQqodO33nNw"
+    },
+    "ccohs-pliers": {
+      "title": "CCOHS, Canada's workplace safety center, on pliers and wire cutters",
+      "type": "industry",
+      "url": "https://www.ccohs.ca/oshanswers/safety_haz/hand_tools/pliers.html"
+    },
+    "phoenix-color-table": {
+      "title": "Phoenix Contact, ferrule color tables",
+      "type": "industry",
+      "url": "https://www.mouser.lt/pdfdocs/PhoenixContact-Tables_colour.pdf"
+    },
+    "knipex-7861150": {
+      "title": "KNIPEX product page, 78 61 150",
+      "type": "manufacturer",
+      "url": "https://www.knipex.com/en-uk/p/78-61-150"
+    },
+    "knipex-7861150-v01": {
+      "title": "KNIPEX product page, 78 61 150 V01 with holster",
+      "type": "manufacturer",
+      "url": "https://www.knipex.com/en-uk/p/78-61-150-V01"
+    },
+    "knipex-slim-knips": {
+      "title": "KNIPEX, Slim Knips",
+      "type": "manufacturer",
+      "url": "https://www.knipex.com/slim-knips"
+    },
+    "knipex-us-slim-knips": {
+      "title": "KNIPEX Tools US, Slim Knips",
+      "type": "manufacturer",
+      "url": "https://www.knipex-tools.com/slim-knips"
+    },
+    "hausoftools-7861150": {
+      "title": "Haus of Tools listing, 78 61 150 SBA",
+      "type": "retailer",
+      "url": "https://hausoftools.com/products/knipex-78-61-150-sba-6-slim-knips"
+    },
+    "gadgeteer-slim-knips": {
+      "title": "Gadgeteer, Slim Knips article",
+      "type": "industry",
+      "url": "https://the-gadgeteer.com/?p=543353"
+    },
+    "knipex-1252195-manual": {
+      "title": "KNIPEX operating instructions, 12 52 195",
+      "type": "manufacturer",
+      "url": "https://web-assets.knipex.com/sites/default/files/documents/12-52-195_EN_AUTOMATIC-INSULATION-STRIPPER_OPERATING-INSTRUCTIONS_KNIPEX_RZ.PDF"
+    },
+    "knipex-1252195-pdf": {
+      "title": "KNIPEX datasheet, 12 52 195, hosted by Farnell",
+      "type": "manufacturer",
+      "url": "https://www.farnell.com/datasheets/3709009.pdf"
+    },
+    "knipex-us-1252195": {
+      "title": "KNIPEX Tools US product page, 12 52 195",
+      "type": "manufacturer",
+      "url": "https://www.knipex-tools.com/products/wire-strippers-and-dismantling-tools/automatic-wire-strippers/automatic-wire-stripper-mm2/1252195"
+    },
+    "knipex-3422130esd": {
+      "title": "KNIPEX product page, 34 22 130 ESD",
+      "type": "manufacturer",
+      "url": "https://www.knipex.com/products/electronics-pliers/precision-electronics-gripping-pliers-esd-with-bolted-joint/precision-electronics-gripping-pliers-esd-bolted-joint/3422130ESD"
+    },
+    "knipex-3422130esd-pdf": {
+      "title": "KNIPEX datasheet, 34 22 130 ESD, hosted by Farnell",
+      "type": "manufacturer",
+      "url": "https://www.farnell.com/datasheets/3709107.pdf"
+    },
+    "knipex-us-3422130esd": {
+      "title": "KNIPEX Tools US product page, 34 22 130 ESD",
+      "type": "manufacturer",
+      "url": "https://www.knipex-tools.com/products/electronics-pliers/precision-gripping-pliers-esd/electronics-pliers-flat-tips-esd-handles/3422130ESD"
+    },
+    "desco-esd-tools": {
+      "title": "Desco, ESD questions and answers on hand tools",
+      "type": "industry",
+      "url": "https://esdsystems.descoindustries.com/QuestionsAndAnswers/ShowQuestion.aspx?i=661"
+    },
+    "knipex-photos-7861125": {
+      "title": "KNIPEX application photos of the 78 61 125, shown by Haus of Tools",
+      "type": "manufacturer",
+      "url": "https://hausoftools.com/products/knipex-78-61-125-electronic-super-knips-cutters"
+    },
+    "knipex-photos-162050": {
+      "title": "KNIPEX application photos of the 16 20 50, shown by Haus of Tools",
+      "type": "manufacturer",
+      "url": "https://hausoftools.com/products/knipex-16-20-50-sb-folding-knife-for-electricians"
+    },
+    "adafruit-soldering": {
+      "title": "Adafruit Guide to Excellent Soldering",
+      "type": "industry",
+      "url": "https://learn.adafruit.com/adafruit-guide-excellent-soldering?view=all"
+    },
+    "foa-safety": {
+      "title": "FOA, the Fiber Optic Association, on fiber safety",
+      "type": "industry",
+      "url": "https://www.foa.org/tech/ref/safety/safe.html"
+    },
+    "handyman-stripping": {
+      "title": "Family Handyman, stripping wire and cable",
+      "type": "industry",
+      "url": "https://www.familyhandyman.com/project/stripping-wire/"
+    },
+    "mdc-knife": {
+      "title": "Missouri Department of Conservation, using a pocketknife safely",
+      "type": "industry",
+      "url": "https://mdc.mo.gov/magazines/xplor/2025-07/how-use-pocketknife-safely"
+    },
+    "stex24-ferrules": {
+      "title": "stex24, wire ferrule color systems",
+      "type": "industry",
+      "url": "https://stex24.com/guide/wire-ferrules"
+    },
+    "hyperphysics-awg": {
+      "title": "HyperPhysics, Georgia State University, copper wire table",
+      "type": "industry",
+      "url": "https://hyperphysics.gsu.edu/hbase/Tables/wirega.html"
+    },
+    "nema-nmb": {
+      "title": "NEMA bulletin, NM-B jacket colors",
+      "type": "industry",
+      "url": "https://www.nema.org/docs/default-source/technical-document-library/type-nm-b-cable-jacket-color-coding-for-conductor-size-idenification.pdf"
+    },
+    "elliott-ampacity": {
+      "title": "Elliott Electric, conductor ampacity table (2005 NEC)",
+      "type": "industry",
+      "url": "https://elliottelectric.com/StaticPages/ElectricalReferences/ElectricalTables/Allowable_Ampacities.html"
+    },
+    "encore-ampacity": {
+      "title": "Encore Wire, wire size table",
+      "type": "industry",
+      "url": "https://encorewire.com/products/tools-and-resources/calculators/wire-size-table.html"
+    },
+    "jaspector-irc": {
+      "title": "Jaspector, wire gauge selection under the 2024 IRC",
+      "type": "industry",
+      "url": "https://www.jaspector.com/codes/irc-2024/ch37-branch-circuits/wire-gauge-selection-irc-2024/"
+    },
+    "iaei-10amp": {
+      "title": "IAEI Magazine, The evolution of the 10-ampere branch circuit",
+      "type": "industry",
+      "url": "https://iaeimagazine.org/electrical-fundamentals/the-evolution-of-the-10-ampere-branch-circuit/"
+    },
+    "handyman-gauge": {
+      "title": "Family Handyman, wire gauge sizes",
+      "type": "industry",
+      "url": "https://www.familyhandyman.com/article/wire-gauge-sizes/"
+    },
+    "expertce-colors": {
+      "title": "ExpertCE, NEC wire color codes",
+      "type": "industry",
+      "url": "https://expertce.com/learn-articles/nec-wire-color-codes/"
+    },
+    "allaboutcircuits-colors": {
+      "title": "AllAboutCircuits, wiring color codes",
+      "type": "industry",
+      "url": "https://www.allaboutcircuits.com/TEXTBOOK/reference/chpt-2/wiring-color-codes/"
+    },
+    "eepower-drop": {
+      "title": "EEPower, voltage drop under the NEC",
+      "type": "industry",
+      "url": "https://eepower.com/technical-articles/national-electrical-code-basics-computing-voltage-drop-in-branch-circuits-and-feeders-part-1/"
+    },
+    "homedepot-cable": {
+      "title": "Home Depot, types of electrical wires and cables",
+      "type": "retailer",
+      "url": "https://www.homedepot.com/c/ab/types-of-electrical-wires-and-cables/9ba683603be9fa5395fab909fc2be22"
+    },
+    "iaei-cable": {
+      "title": "IAEI Magazine, cable basics",
+      "type": "industry",
+      "url": "https://iaeimagazine.org/electrical-fundamentals/cheat-sheet-cable-basics/"
+    },
+    "reliableplant-pliers": {
+      "title": "Reliable Plant, The rights and wrongs of using pliers",
+      "type": "industry",
+      "url": "https://www.reliableplant.com/Articles/Print/6543"
+    },
+    "general-practice": {
+      "title": "Common trade practice, not from a cited source",
+      "type": "uncited",
+      "url": null
+    }
+  },
+  "tools": [
+    {
+      "id": "knipex-97-72-180",
+      "part_number": "97 72 180",
+      "name": "Crimping Pliers for Wire Ferrules",
+      "status": "identified",
+      "category": "crimping",
+      "summary": "Crimps wire ferrules, the small metal sleeves that hold a stranded wire end together, so it seats cleanly in a screw or spring terminal.",
+      "use_for": [
+        "Putting ferrules on stranded wire from 0.25 to 16 mm² (24 to 6 AWG)"
+      ],
+      "not_for": [
+        "Ring, spade or butt terminals and cable lugs. KNIPEX lists this tool for wire ferrules only.",
+        "Anything live. It is not insulated."
+      ],
+      "facts": [
+        {
+          "label": "Capacity",
+          "value": "0.25 to 16 mm², 24 to 6 AWG",
+          "sources": [
+            "knipex-9772180",
+            "knipex-9772180-pdf",
+            "tool-photos"
+          ],
+          "note": "KNIPEX's US product page says 0.25 to 2.5 mm² beside the same 24 to 6 AWG. 6 AWG is about 13 mm², so 2.5 looks like an error. The September 2026 US catalog says 16 mm², but starts the range at 26 AWG. A handle photographed in December 2026 is printed 0,25 - 16 mm² / AWG 24 - 6, which settles it for that version. The one in KNIPEX Brasil's video is printed AWG 23-5."
+        },
+        {
+          "label": "Crimp profiles",
+          "value": "9 half-round dies: 0.25-0.35, 0.5-0.75, 1, 1.5, 2.5, 4, 6, 10 and 16 mm²",
+          "sources": [
+            "knipex-9772180",
+            "knipex-br-video",
+            "tool-photos"
+          ],
+          "note": "KNIPEX's pages say 9 dies without listing them. The sizes come from the marks in KNIPEX Brasil's video. Photos of the actual tool show the same nine dies and confirm the marks from 1 to 16. The two smallest were too faint to read."
+        },
+        {
+          "label": "Crimp shape",
+          "value": "U-shape",
+          "sources": [
+            "knipex-wire-brochure",
+            "knipex-us-catalog"
+          ]
+        },
+        {
+          "label": "Ferrule standard",
+          "value": "DIN 46228 parts 1 and 4",
+          "sources": [
+            "knipex-9772180"
+          ]
+        },
+        {
+          "label": "Length and weight",
+          "value": "180 mm (7 1/4 in), 242 g",
+          "sources": [
+            "knipex-9772180-pdf"
+          ]
+        },
+        {
+          "label": "Insulated to 1000 V",
+          "value": "No",
+          "sources": [
+            "knipex-us-9772180"
+          ]
+        },
+        {
+          "label": "Handle clips",
+          "value": "Takes KNIPEXtend clips, two slots",
+          "sources": [
+            "knipex-9772180",
+            "knipex-us-availability"
+          ],
+          "note": "The US version changed over from September 3, 2024. Older stock may not have the slots."
+        },
+        {
+          "label": "Ratchet",
+          "value": "None mentioned in KNIPEX's listing",
+          "sources": [
+            "knipex-9772180"
+          ],
+          "note": "Not confirmed either way. Check whether yours opens freely partway through a squeeze."
+        }
+      ],
+      "videos": [
+        {
+          "title": "KNIPEX Brasil: 97 72 180 (about 2 min, in Portuguese)",
+          "url": "https://www.youtube.com/watch?v=fSuNZlIVJRA",
+          "note": "This exact model, from KNIPEX. Close-ups show the die marks and a ferrule being crimped."
+        },
+        {
+          "title": "MeuReview: 97 72 180 (about 9 min, in Portuguese)",
+          "url": "https://www.youtube.com/watch?v=HGT_tK3Ph8Q",
+          "note": "This exact model, reviewed independently. Shows stripping, crimping several sizes and the finished crimps."
+        },
+        {
+          "title": "KNIPEX UK: 97 78 180 (16 seconds)",
+          "url": "https://www.youtube.com/watch?v=rnNHiHI9X4A",
+          "note": "The insulated version, same crimping action. Its description mentions live lines. That never applies to the 97 72 180, which is not insulated."
+        },
+        {
+          "title": "Ferrules Direct: How to Crimp Wire Ferrules in 80 Seconds",
+          "url": "https://www.youtube.com/watch?v=MwD-6qi2bfk",
+          "note": "Good for general technique, but it uses a different style of crimper with square jaws that adjust themselves."
+        }
+      ],
+      "size_table": {
+        "title": "Which ferrule and how much to strip",
+        "sources": [
+          "phoenix-ferrules",
+          "termnex-chart",
+          "stex24-ferrules",
+          "knipex-br-video",
+          "tool-photos"
+        ],
+        "visual": {
+          "3": "ferrule"
+        },
+        "columns": [
+          "Wire (AWG)",
+          "Size (mm²)",
+          "Die mark",
+          "Common collar color",
+          "Shortest sleeve (mm)",
+          "Strip about (mm)"
+        ],
+        "rows": [
+          [
+            "24",
+            "0.25",
+            "0.25-0.35",
+            "Yellow or light blue",
+            "6",
+            "9"
+          ],
+          [
+            "22",
+            "0.34",
+            "0.25-0.35",
+            "Turquoise",
+            "6",
+            "9"
+          ],
+          [
+            "20",
+            "0.5",
+            "0.5-0.75",
+            "White",
+            "6",
+            "9"
+          ],
+          [
+            "18",
+            "0.75",
+            "0.5-0.75",
+            "Gray",
+            "6",
+            "9"
+          ],
+          [
+            "18",
+            "1",
+            "1",
+            "Red",
+            "6",
+            "9"
+          ],
+          [
+            "16",
+            "1.5",
+            "1.5",
+            "Black",
+            "8",
+            "11"
+          ],
+          [
+            "14",
+            "2.5",
+            "2.5",
+            "Blue",
+            "8",
+            "11"
+          ],
+          [
+            "12",
+            "4",
+            "4",
+            "Gray",
+            "10",
+            "13"
+          ],
+          [
+            "10",
+            "6",
+            "6",
+            "Yellow",
+            "12",
+            "15"
+          ],
+          [
+            "8",
+            "10",
+            "10",
+            "Red",
+            "12",
+            "15"
+          ],
+          [
+            "6",
+            "16",
+            "16",
+            "Blue",
+            "12",
+            "See pack"
+          ]
+        ],
+        "note": "For single ferrules with a plastic collar. Strip length is the sleeve plus about 3 mm, Phoenix Contact's rule up to 10 mm², so add the difference if your sleeve is longer. Colors follow DIN 46228-4, except the two smallest, which are common practice and not in the standard. French and older German packs use other colors, so go by the size on the pack. AWG and mm² are near matches, not exact. The die marks from 1 to 16 are confirmed on photos of the actual tool. The two smallest were read only from KNIPEX Brasil's video, so check those on your own pliers."
+      },
+      "steps": [
+        {
+          "text": "Switch off the power and confirm the wire is dead.",
+          "sources": [
+            "knipex-us-9772180"
+          ]
+        },
+        {
+          "text": "Check that the wire is stranded copper. Solid wire is generally not crimped with a ferrule, and aluminum must not be.",
+          "sources": [
+            "phoenix-ferrules"
+          ]
+        },
+        {
+          "text": "Choose the ferrule for your wire size from the table. Its sleeve length should match the strip length marked on the terminal.",
+          "sources": [
+            "wago-ferrules"
+          ]
+        },
+        {
+          "text": "Cut the wire square with a cable cutter, so the end isn't crushed.",
+          "sources": [
+            "phoenix-ferrules"
+          ]
+        },
+        {
+          "text": "Strip the wire to the length in the table without nicking any strands. For a bare ferrule with no collar, strip to the sleeve length.",
+          "sources": [
+            "phoenix-ferrules"
+          ]
+        },
+        {
+          "text": "Keep the strands in their original twist. Don't twist them tighter.",
+          "sources": [
+            "phoenix-ferrules"
+          ]
+        },
+        {
+          "text": "Push the wire in until the insulation sits inside the plastic collar and the strands show about 0.5 mm past the tip. If they stick out more, trim them. If none show, strip a little more.",
+          "sources": [
+            "factorymation-note",
+            "phoenix-ferrules"
+          ]
+        },
+        {
+          "text": "Find the die marked with your wire's mm² size. KNIPEX says to match the die to the ferrule and wire together, and the dies are marked to prevent mix-ups.",
+          "sources": [
+            "knipex-9772180",
+            "knipex-us-crimp-sheet"
+          ]
+        },
+        {
+          "text": "Lay the metal sleeve in the die, right up to the plastic collar but not under it.",
+          "sources": [
+            "digikey-quality"
+          ]
+        },
+        {
+          "text": "Hold the wire so it can't slide back, and squeeze the handles fully closed in one smooth motion. If your pliers have no ratchet, nothing will tell you when the crimp is complete.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "If the sleeve is longer than the die is wide, crimp again along it, working from the tip toward the collar.",
+          "sources": [
+            "weidmueller-crimping"
+          ]
+        },
+        {
+          "text": "Look it over, then pull on the wire and ferrule to confirm the crimp holds.",
+          "sources": [
+            "factorymation-note"
+          ]
+        },
+        {
+          "text": "If it moves, cut it off and start again with a new ferrule. Practice on scrap wire first.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Put the ferrule in the terminal with its crimped face flat against the contact, and tighten to the terminal's stated torque.",
+          "sources": [
+            "wago-ferrules",
+            "factorymation-note"
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "text": "The metal sleeve is crimped and the plastic collar is unmarked.",
+          "sources": [
+            "digikey-quality"
+          ]
+        },
+        {
+          "text": "Strands are flush or about 0.5 mm past the tip, with none loose outside the sleeve.",
+          "sources": [
+            "phoenix-ferrules"
+          ]
+        },
+        {
+          "text": "The sleeve has no cracks or large burrs.",
+          "sources": [
+            "phoenix-ferrules"
+          ]
+        },
+        {
+          "text": "The ferrule doesn't slide or turn when you pull on it.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "text": "Crimping the plastic collar instead of the metal. It can pass a tug test and still fail later.",
+          "sources": [
+            "digikey-quality"
+          ]
+        },
+        {
+          "text": "Using a die that is too big, which leaves the wire loose, or too small, which can split the sleeve.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Reading the die marks as AWG. They are in mm².",
+          "sources": [
+            "knipex-br-video",
+            "knipex-us-crimp-sheet"
+          ]
+        },
+        {
+          "text": "Stripping too short, so no wire shows at the tip and you can't judge the crimp.",
+          "sources": [
+            "digikey-quality"
+          ]
+        },
+        {
+          "text": "Assuming a ferrule fits every terminal rated for the bare wire. The ferrule makes the wire thicker, and the terminal maker has to allow it.",
+          "sources": [
+            "wago-ferrules"
+          ]
+        }
+      ],
+      "unknowns": [
+        "Whether it has a ratchet",
+        "Whether it can crimp twin ferrules, which hold two wires. KNIPEX gives twin sizes for some of its other crimpers but not this one."
+      ],
+      "figures": [
+        {
+          "id": "crimp-zone",
+          "title": "Where the crimp goes",
+          "caption": "Crimp the metal sleeve, right up to the plastic collar but never on it. About 0.5 mm of strand shows past the tip.",
+          "steps": [
+            7,
+            9
+          ]
+        },
+        {
+          "id": "die-pick",
+          "title": "Which die to use",
+          "caption": "The dies run from small at the tip to large by the joint, with sizes marked in mm². The two smallest are not labeled in this drawing.",
+          "steps": [
+            8
+          ]
+        },
+        {
+          "id": "crimp-section",
+          "title": "What a full crimp does inside",
+          "caption": "Cut through the sleeve: loose strands before, one packed shape after. Simplified drawing.",
+          "steps": [
+            10,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knipex-97-53-04",
+      "part_number": "97 53 04",
+      "name": "Self-Adjusting Crimping Pliers for Wire Ferrules",
+      "status": "identified",
+      "category": "crimping",
+      "summary": "Crimps wire ferrules into a square from all four sides. It adjusts itself to the ferrule and holds shut until the crimp is finished, so there is no die to choose.",
+      "use_for": [
+        "Ferrules from 28 to 6 AWG on stranded copper wire",
+        "Twin ferrules, which hold two wires",
+        "Jobs with many wires or mixed sizes, since nothing needs changing up to 10 mm²"
+      ],
+      "not_for": [
+        "Anything live. It is not insulated.",
+        "Insulated ring, spade or butt terminals. KNIPEX lists it for ferrules only.",
+        "Solid wire, which generally doesn't need a ferrule"
+      ],
+      "facts": [
+        {
+          "label": "Capacity",
+          "value": "0.08 to 16 mm², 28 to 6 AWG",
+          "sources": [
+            "knipex-975304",
+            "knipex-975304-pdf"
+          ],
+          "note": "The handle in KNIPEX's photos is printed AWG 28-5. KNIPEX's US page lists 28 to 8 and 6 AWG, which matches the two dial settings."
+        },
+        {
+          "label": "Dial",
+          "value": "Two settings: up to 10 mm² and 16 mm²",
+          "sources": [
+            "knipex-975304-pdf",
+            "element14-975304"
+          ]
+        },
+        {
+          "label": "Crimp shape",
+          "value": "Square",
+          "sources": [
+            "knipex-975304",
+            "knipex-975304-video",
+            "knipex-us-975304"
+          ]
+        },
+        {
+          "label": "Twin ferrules",
+          "value": "Up to 2 x 6 mm² (2 x 10 AWG)",
+          "sources": [
+            "knipex-975304"
+          ],
+          "note": "An older KNIPEX datasheet says 2 x 4 mm², or 2 x 12 AWG. If your pliers are older, stay with the lower figure."
+        },
+        {
+          "label": "Ratchet",
+          "value": "Yes, and it can be released partway",
+          "sources": [
+            "knipex-975304",
+            "element14-975304"
+          ]
+        },
+        {
+          "label": "Ferrule standard",
+          "value": "DIN 46228 parts 1 and 4",
+          "sources": [
+            "knipex-us-975304",
+            "knipex-975304-pdf"
+          ]
+        },
+        {
+          "label": "Length and weight",
+          "value": "180 mm (7 in), 459 g",
+          "sources": [
+            "knipex-975304"
+          ],
+          "note": "KNIPEX also prints 405 g in places, and its US page says 0.94 lb, about 426 g."
+        },
+        {
+          "label": "Insulated to 1000 V",
+          "value": "No",
+          "sources": [
+            "knipex-us-975304"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Switch off the power, confirm the wire is dead and put on eye protection.",
+          "sources": [
+            "knipex-us-975304"
+          ]
+        },
+        {
+          "text": "Choose the ferrule for your wire size and strip the wire to the length in the table.",
+          "sources": [
+            "phoenix-ferrules"
+          ]
+        },
+        {
+          "text": "Check the dial. Use the 10 setting for everything up to 10 mm², and the 16 setting only for 16 mm² (6 AWG).",
+          "sources": [
+            "knipex-975304-pdf",
+            "element14-975304"
+          ]
+        },
+        {
+          "text": "Push the wire into the ferrule until the insulation sits inside the plastic collar and the strands show about 0.5 mm past the tip.",
+          "sources": [
+            "factorymation-note",
+            "phoenix-ferrules"
+          ]
+        },
+        {
+          "text": "Put the metal sleeve into the star-shaped opening from the side, up to the plastic collar. Keep the collar out of the jaws.",
+          "sources": [
+            "knipex-975304-pdf",
+            "digikey-quality"
+          ]
+        },
+        {
+          "text": "Hold the wire still and squeeze until the handles release on their own. They won't open before the crimp is finished.",
+          "sources": [
+            "knipex-us-975304",
+            "element14-975304"
+          ]
+        },
+        {
+          "text": "If something is wrong partway, use the small release lever instead of forcing the handles.",
+          "sources": [
+            "element14-975304"
+          ]
+        },
+        {
+          "text": "Look it over, then pull on the wire and ferrule to confirm the crimp holds.",
+          "sources": [
+            "factorymation-note"
+          ]
+        },
+        {
+          "text": "Seat the square end flat in the terminal and tighten to the terminal's stated torque.",
+          "sources": [
+            "factorymation-note",
+            "general-practice"
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "title": "KNIPEX: 97 53 04 (38 seconds)",
+          "url": "https://www.youtube.com/shorts/Ai3XDoUvDn4",
+          "note": "Shows the four jaws closing around the wire from the inside, and the finished square crimp."
+        },
+        {
+          "title": "Weidinger: 97 53 04 (72 seconds, in German)",
+          "url": "https://www.youtube.com/watch?v=BNDKso8_-FU",
+          "note": "Crimps a fine wire, a twin ferrule and a thick wire, and shows the dial."
+        }
+      ],
+      "checks": [
+        {
+          "text": "The sleeve is square and even. A diamond shape means the wire is too thin for that ferrule.",
+          "sources": [
+            "element14-975304"
+          ]
+        },
+        {
+          "text": "The collar is whole, and strands show at the tip.",
+          "sources": [
+            "digikey-quality"
+          ]
+        },
+        {
+          "text": "The ferrule doesn't move when you pull on it.",
+          "sources": [
+            "factorymation-note"
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "text": "Leaving the dial on 16 for smaller wire, or on 10 for 16 mm².",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Forcing the handles open before the ratchet lets go.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Crimping on the plastic collar.",
+          "sources": [
+            "digikey-quality"
+          ]
+        },
+        {
+          "text": "Using a ferrule that is too big and trusting the pliers to make up for it. They fit the sleeve, not the wire.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "unknowns": [
+        "Whether a square 16 mm² crimp fits your terminal. Check the terminal's opening first."
+      ],
+      "size_table": {
+        "title": "Which ferrule, how much to strip, and the dial",
+        "sources": [
+          "phoenix-ferrules",
+          "termnex-chart",
+          "stex24-ferrules",
+          "knipex-975304-pdf"
+        ],
+        "visual": {
+          "3": "ferrule"
+        },
+        "columns": [
+          "Wire (AWG)",
+          "Size (mm²)",
+          "Dial",
+          "Common collar color",
+          "Shortest sleeve (mm)",
+          "Strip about (mm)"
+        ],
+        "rows": [
+          [
+            "24",
+            "0.25",
+            "10",
+            "Yellow or light blue",
+            "6",
+            "9"
+          ],
+          [
+            "22",
+            "0.34",
+            "10",
+            "Turquoise",
+            "6",
+            "9"
+          ],
+          [
+            "20",
+            "0.5",
+            "10",
+            "White",
+            "6",
+            "9"
+          ],
+          [
+            "18",
+            "0.75",
+            "10",
+            "Gray",
+            "6",
+            "9"
+          ],
+          [
+            "18",
+            "1",
+            "10",
+            "Red",
+            "6",
+            "9"
+          ],
+          [
+            "16",
+            "1.5",
+            "10",
+            "Black",
+            "8",
+            "11"
+          ],
+          [
+            "14",
+            "2.5",
+            "10",
+            "Blue",
+            "8",
+            "11"
+          ],
+          [
+            "12",
+            "4",
+            "10",
+            "Gray",
+            "10",
+            "13"
+          ],
+          [
+            "10",
+            "6",
+            "10",
+            "Yellow",
+            "12",
+            "15"
+          ],
+          [
+            "8",
+            "10",
+            "10",
+            "Red",
+            "12",
+            "15"
+          ],
+          [
+            "6",
+            "16",
+            "16",
+            "Blue",
+            "12",
+            "See pack"
+          ]
+        ],
+        "note": "For single ferrules with a plastic collar. Strip length is the sleeve plus about 3 mm, Phoenix Contact's rule up to 10 mm², so add the difference if your sleeve is longer. Colors follow DIN 46228-4, except the two smallest, which are common practice and not in the standard. French and older German packs use other colors, so go by the size on the pack. AWG and mm² are near matches, not exact. The pliers also take sizes below 0.25 mm², which this table doesn't list."
+      },
+      "figures": [
+        {
+          "id": "square-jaws",
+          "title": "Where the ferrule goes",
+          "caption": "The metal sleeve goes in the star-shaped opening. Four jaws press it square. The collar stays outside.",
+          "steps": [
+            5
+          ]
+        },
+        {
+          "id": "dial",
+          "title": "Set the dial first",
+          "caption": "Use 10 for everything up to 10 mm². Use 16 only for 16 mm².",
+          "steps": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knipex-78-61-125",
+      "part_number": "78 61 125",
+      "name": "Electronic Super Knips",
+      "status": "identified",
+      "category": "cutting",
+      "summary": "Small, sharp cutters that leave a flat end on fine wire. Use them to trim component leads, snip wire in crowded spots and cut small cable ties. The skill is in choosing the right part of the jaws and facing the flat side the right way.",
+      "use_for": [
+        "Trimming component leads on a circuit board",
+        "Soft wire, such as copper, from 0.2 to 1.6 mm (up to about 14 AWG)",
+        "Medium-hard wire up to 1.2 mm (3/64 in)",
+        "Cutting small cable ties, which KNIPEX's US page lists",
+        "Fiber optic strands, which KNIPEX lists as suitable"
+      ],
+      "not_for": [
+        "Hard or piano wire, hardened pins, screws and guitar strings. KNIPEX gives no hard-wire rating.",
+        "Static-sensitive work that calls for ESD tools. That is a separate model, 78 61 125 ESD.",
+        "Anything live. It is not insulated."
+      ],
+      "size_table": {
+        "title": "The four parts to know",
+        "columns": [
+          "Part",
+          "Where",
+          "Use it for"
+        ],
+        "rows": [
+          [
+            "1. Tips",
+            "The very front",
+            "Single fine leads, and wire in tight spots"
+          ],
+          [
+            "2. Cutting edges",
+            "About 3/8 in, from the tips back toward the joint",
+            "Thicker wire and cable ties. The closer to the joint, the more force you have"
+          ],
+          [
+            "3. Flat side",
+            "The side of the jaws that closes flat, with no hollow",
+            "Facing the piece you keep, so its end comes out flat"
+          ],
+          [
+            "4. Handles",
+            "Behind the joint",
+            "Squeezing. A spring opens them again, and the size limits are printed on them"
+          ]
+        ],
+        "note": "The numbers match the first drawing, which was drawn from a photo of the actual tool. The length of the cutting edges is from KNIPEX's US page.",
+        "sources": [
+          "knipex-us-7861125",
+          "tool-photos"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Soft wire",
+          "value": "0.2 to 1.6 mm (1/64 to 1/16 in)",
+          "sources": [
+            "knipex-7861125",
+            "knipex-us-7861125",
+            "tool-photos"
+          ]
+        },
+        {
+          "label": "Medium-hard wire",
+          "value": "Up to 1.2 mm (3/64 in)",
+          "sources": [
+            "knipex-7861125",
+            "knipex-us-7861125",
+            "tool-photos"
+          ],
+          "note": "The handle prints this limit as Fe, for iron. KNIPEX's US page compares this wire to a nail."
+        },
+        {
+          "label": "Hard wire",
+          "value": "No rating given",
+          "sources": [
+            "knipex-7861125"
+          ]
+        },
+        {
+          "label": "Cable ties",
+          "value": "Listed, with no width given",
+          "sources": [
+            "knipex-us-7861125"
+          ]
+        },
+        {
+          "label": "Cut",
+          "value": "Flush, edges ground without a bevel",
+          "sources": [
+            "knipex-7861125",
+            "knipex-us-7861125"
+          ]
+        },
+        {
+          "label": "Cutting edges",
+          "value": "About 9 mm (23/64 in) long",
+          "sources": [
+            "knipex-us-7861125"
+          ]
+        },
+        {
+          "label": "Edge hardness",
+          "value": "About 64 HRC",
+          "sources": [
+            "knipex-7861125",
+            "knipex-us-7861125"
+          ],
+          "note": "One line on KNIPEX's page says about 62."
+        },
+        {
+          "label": "Handle clips",
+          "value": "Not on KNIPEX's KNIPEXTEND list",
+          "sources": [
+            "knipex-us-availability"
+          ]
+        },
+        {
+          "label": "Length and weight",
+          "value": "125 mm (5 in), 56 g",
+          "sources": [
+            "knipex-us-7861125",
+            "knipex-7861125"
+          ]
+        },
+        {
+          "label": "Insulated to 1000 V",
+          "value": "No",
+          "sources": [
+            "knipex-us-7861125"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Switch off the power and put on eye protection.",
+          "sources": [
+            "knipex-us-7861125"
+          ]
+        },
+        {
+          "text": "Check the wire's size and material against the limits under Specs. If you can't tell whether steel wire is soft or hard, use a different cutter.",
+          "sources": [
+            "knipex-us-7861125",
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Turn the flat side of the jaws toward the piece you're keeping.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Use the tips for fine leads. Set thicker wire deeper in the jaws.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Hold the loose end or point it at the floor. This model's listing shows no lead catcher, unlike the 78 71 125.",
+          "sources": [
+            "knipex-7861125",
+            "knipex-7871125"
+          ]
+        },
+        {
+          "text": "Squeeze straight and smoothly, then let the spring open the jaws.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "jobs": [
+        {
+          "title": "Trim a lead after soldering",
+          "part": "1. Tips",
+          "steps": [
+            {
+              "text": "Let the joint cool without moving it. Movement while solder sets makes a weak joint.",
+              "sources": [
+                "adafruit-soldering"
+              ]
+            },
+            {
+              "text": "Turn the flat side toward the board.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Close the tips around the lead just above the solder.",
+              "sources": [
+                "adafruit-soldering"
+              ]
+            },
+            {
+              "text": "Hold the free end with a finger, then squeeze.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Look for leads that are still long. One that bends over can touch its neighbor and cause a short.",
+              "sources": [
+                "adafruit-soldering"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Cutting into the solder itself. That can crack the joint.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": [
+            {
+              "id": "lead-trim",
+              "title": "Just above the solder",
+              "caption": "Flat side toward the board."
+            }
+          ]
+        },
+        {
+          "title": "Cut wire to length",
+          "part": "2. Cutting edges",
+          "steps": [
+            {
+              "text": "Mark the length on the piece you're keeping.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Set the wire straight across the edges. Wire near 1.6 mm goes close to the joint.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Face the flat side toward the piece you're keeping.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Squeeze in one smooth motion.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Twisting or rocking the cutters to finish a cut. If it won't cut, the wire is too thick or too hard.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": [
+            {
+              "id": "flat-side",
+              "title": "Flat side toward the piece you keep",
+              "caption": "The other side leaves a pointed end on the scrap."
+            }
+          ]
+        },
+        {
+          "title": "Remove a part from a board",
+          "part": "1. Tips",
+          "steps": [
+            {
+              "text": "Unplug the board and let any large capacitors discharge.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Be sure you won't reuse the part. This ruins it.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Reach between the parts with the slim tips. KNIPEX shows them working on a crowded board.",
+              "sources": [
+                "knipex-photos-7861125"
+              ]
+            },
+            {
+              "text": "Cut each lead close to the part and lift the part out.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Remove the short ends one at a time with a soldering iron.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Pulling on the part before every lead is cut. That can lift the copper pads off the board.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": [
+            {
+              "id": "part-out",
+              "title": "Cut every lead first",
+              "caption": "Cut close to the part. The short ends stay in the board for now."
+            }
+          ]
+        },
+        {
+          "title": "Trim a cable tie",
+          "part": "2. Cutting edges",
+          "steps": [
+            {
+              "text": "Pull the tie tight by hand first. This tool has no stop for tightening, unlike the 78 61 150.",
+              "sources": [
+                "knipex-us-slim-knips",
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Lay the flat side against the tie's head.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Cut the tail level with the head.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Run a finger over it. There should be no sharp stub.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Using it on wide, heavy ties. KNIPEX gives no size limit for this model, so keep to small ones.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": [
+            {
+              "id": "tie-trim",
+              "title": "Cut against the head",
+              "caption": "Leave no sharp stub."
+            }
+          ]
+        },
+        {
+          "title": "Cut a fiber optic strand",
+          "part": "1. Tips",
+          "steps": [
+            {
+              "text": "Wear safety glasses with side shields. Fiber scraps are tiny, clear and sharp.",
+              "sources": [
+                "foa-safety"
+              ]
+            },
+            {
+              "text": "Make sure no light source is connected. Never look into the end of a fiber.",
+              "sources": [
+                "foa-safety"
+              ]
+            },
+            {
+              "text": "Work over a black mat, so you can see the scraps.",
+              "sources": [
+                "foa-safety"
+              ]
+            },
+            {
+              "text": "Hold both sides of the strand and cut with the tips.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Put every scrap in a marked container with a lid, then wash your hands.",
+              "sources": [
+                "foa-safety"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Treating this as the finished end. A connector or splice needs a clean cut from a fiber cleaver.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": []
+        }
+      ],
+      "checks": [
+        {
+          "text": "The kept end is flat, with no pinched point or burr.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Closed against a light, the edges show no nicks.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "text": "Cutting hard steel. The thin, hard edges can chip.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Twisting, prying or pulling with the jaws closed on the wire.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Cutting thick wire with the tips.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Using it as a general side cutter on cable.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "unknowns": [
+        "Any rating for hard wire",
+        "The widest cable tie it should cut"
+      ],
+      "figures": [
+        {
+          "id": "snip-parts",
+          "title": "The four parts to know",
+          "caption": "Drawn from a photo of the actual tool. The numbers match the table below.",
+          "steps": [
+            3,
+            4
+          ]
+        },
+        {
+          "id": "jaw-depth",
+          "title": "Where to put the wire",
+          "caption": "Use the tips for fine leads. Set wire near the size limit deeper in the jaws.",
+          "steps": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knipex-78-61-150",
+      "part_number": "78 61 150",
+      "name": "Slim Knips Precision Cutters",
+      "status": "identified",
+      "category": "cutting",
+      "summary": "Slim cutters for fine wire and cable ties in tight spots. A slider stops the blades short so you can pull a tie tight, then slides back so you can cut the tail flush.",
+      "use_for": [
+        "Cable ties: tightening, trimming flush and cutting off",
+        "Solid copper wire up to 1.6 mm (about 14 AWG)",
+        "Fine stranded wire up to about 12 AWG",
+        "Trimming fine wire flush, from 0.2 mm"
+      ],
+      "not_for": [
+        "Steel wire, screws, pins or guitar strings. KNIPEX lists it for soft materials.",
+        "Cable ties wider than 1/4 in",
+        "Static-sensitive work that calls for ESD tools. KNIPEX doesn't list it as ESD.",
+        "Anything live. KNIPEX gives no insulation rating."
+      ],
+      "facts": [
+        {
+          "label": "Solid copper",
+          "value": "0.2 to 1.6 mm",
+          "sources": [
+            "knipex-7861150",
+            "knipex-slim-knips"
+          ]
+        },
+        {
+          "label": "Fine stranded wire",
+          "value": "Up to 4 mm² (about 12 AWG)",
+          "sources": [
+            "knipex-7861150",
+            "hausoftools-7861150"
+          ],
+          "note": "KNIPEX's page for the holster version says 6 mm². Stay with the lower figure."
+        },
+        {
+          "label": "Cable ties",
+          "value": "Up to 1/4 in (about 6 mm) wide",
+          "sources": [
+            "hausoftools-7861150",
+            "gadgeteer-slim-knips"
+          ]
+        },
+        {
+          "label": "Cut",
+          "value": "Shear cut, with the edges offset slightly",
+          "sources": [
+            "knipex-7861150",
+            "knipex-us-slim-knips"
+          ]
+        },
+        {
+          "label": "Edge hardness",
+          "value": "About 56 HRC",
+          "sources": [
+            "hausoftools-7861150"
+          ],
+          "note": "Softer than the 78 61 125, which is about 64."
+        },
+        {
+          "label": "Holster",
+          "value": "78 09 LE, included with the V01 version",
+          "sources": [
+            "knipex-7861150",
+            "knipex-7861150-v01"
+          ]
+        },
+        {
+          "label": "Length and weight",
+          "value": "150 mm (6 in), 48 g",
+          "sources": [
+            "knipex-7861150"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Make sure the circuit is off and put on eye protection.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Slide the lock back so the blades can open and close fully.",
+          "sources": [
+            "gadgeteer-slim-knips"
+          ]
+        },
+        {
+          "text": "Hold it the way that suits the space: in your whole hand, with your thumb, or like tweezers.",
+          "sources": [
+            "knipex-us-slim-knips"
+          ]
+        },
+        {
+          "text": "Hold or cover the loose end so it doesn't fly.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Squeeze straight and smoothly, then let the spring open the blades.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Close the handles and push the slider to lock them before you put it away.",
+          "sources": [
+            "gadgeteer-slim-knips"
+          ]
+        }
+      ],
+      "jobs": [
+        {
+          "title": "Tighten and trim a cable tie",
+          "part": null,
+          "steps": [
+            {
+              "text": "Thread the tie and pull it snug by hand.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "With the jaws open, push the slider forward. Now the blades can't close all the way.",
+              "sources": [
+                "hausoftools-7861150",
+                "gadgeteer-slim-knips"
+              ]
+            },
+            {
+              "text": "Grip the tail close to the head and pull until the tie is tight.",
+              "sources": [
+                "knipex-us-slim-knips",
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Pull the slider back so the blades can close.",
+              "sources": [
+                "gadgeteer-slim-knips"
+              ]
+            },
+            {
+              "text": "Cut the tail flush against the head.",
+              "sources": [
+                "knipex-us-slim-knips"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Pulling so hard that the tie dents the cable's jacket.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": [
+            {
+              "id": "tie-tighten",
+              "title": "Slider forward: tighten",
+              "caption": "The blades stop short of closing, so they pull the tail without cutting it."
+            },
+            {
+              "id": "tie-trim",
+              "title": "Cut against the head",
+              "caption": "Leave no sharp stub."
+            }
+          ]
+        },
+        {
+          "title": "Cut off an old cable tie",
+          "part": null,
+          "steps": [
+            {
+              "text": "Slide the lock back and open the jaws wide.",
+              "sources": [
+                "gadgeteer-slim-knips",
+                "knipex-slim-knips"
+              ]
+            },
+            {
+              "text": "Slip one blade under the tie, away from the cables if you can.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Check that no wire is between the blades, then cut.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Cutting blind behind a bundle, where you can nick a wire.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": []
+        }
+      ],
+      "videos": [
+        {
+          "title": "KNIPEX: Slim Knips page, with short clips",
+          "url": "https://www.knipex.com/slim-knips",
+          "note": "KNIPEX's page has short clips of the lock, the cable tie steps and the three grips. We haven't viewed the clips themselves."
+        }
+      ],
+      "checks": [
+        {
+          "text": "The tie's tail is level with the head, with no sharp stub.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "The closed blades show no nicks when you hold them up to a light.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "text": "Leaving the slider forward and squeezing harder when it won't cut.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Twisting or prying with the blades closed on the wire.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Cutting steel, which can chip the edges.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "unknowns": [
+        "Any rating for medium-hard or hard wire",
+        "Which side of the blades leaves the flatter end"
+      ]
+    },
+    {
+      "id": "knipex-34-22-130-esd",
+      "part_number": "34 22 130 ESD",
+      "name": "Precision Electronics Gripping Pliers",
+      "status": "identified",
+      "category": "gripping",
+      "summary": "Small pliers with slim, half-round jaws for holding, placing and bending fine parts. The handles let static drain away slowly, which helps protect sensitive electronics when you are grounded too.",
+      "use_for": [
+        "Holding and placing small electronic and mechanical parts",
+        "Bending component leads and fine wire",
+        "Work on static-sensitive circuit boards"
+      ],
+      "not_for": [
+        "Anything live. ESD handles are not insulation, and KNIPEX says to switch off the power.",
+        "Cutting. It has no cutting edges.",
+        "Turning nuts or pulling hard. The tips are only 1.6 mm wide."
+      ],
+      "facts": [
+        {
+          "label": "Jaws",
+          "value": "Half-round, 22.7 mm (7/8 in) long",
+          "sources": [
+            "knipex-3422130esd-pdf",
+            "knipex-us-3422130esd"
+          ]
+        },
+        {
+          "label": "Gripping faces",
+          "value": "Smooth, with the edges deburred",
+          "sources": [
+            "knipex-3422130esd"
+          ]
+        },
+        {
+          "label": "Tips",
+          "value": "1.6 mm wide and 1.6 mm thick (1/16 in)",
+          "sources": [
+            "knipex-3422130esd",
+            "knipex-us-3422130esd"
+          ]
+        },
+        {
+          "label": "ESD",
+          "value": "Dissipative handles, DIN EN 61340-5",
+          "sources": [
+            "knipex-3422130esd"
+          ],
+          "note": "KNIPEX gives no resistance value on these pages."
+        },
+        {
+          "label": "Joint",
+          "value": "Bolted, with no play, and a double spring",
+          "sources": [
+            "knipex-3422130esd"
+          ]
+        },
+        {
+          "label": "Length and weight",
+          "value": "130 mm (5 1/4 in), 65 g",
+          "sources": [
+            "knipex-3422130esd",
+            "knipex-us-3422130esd"
+          ]
+        },
+        {
+          "label": "Insulated to 1000 V",
+          "value": "No",
+          "sources": [
+            "knipex-us-3422130esd"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Switch off the power, unplug the device and put on eye protection.",
+          "sources": [
+            "knipex-us-3422130esd"
+          ]
+        },
+        {
+          "text": "For static-sensitive parts, wear a grounded wrist strap. The handles need a path to ground through you.",
+          "sources": [
+            "desco-esd-tools"
+          ]
+        },
+        {
+          "text": "Hold the pliers by the handles, with bare hands or ESD gloves, so static can drain.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Grip small parts with the tips. Use the thicker part of the jaws when you need more force.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Squeeze only enough to hold the part. The smooth faces won't bite, so a slipping part needs a better angle, not more force.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Let the spring open the jaws.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "jobs": [
+        {
+          "title": "Bend a component lead",
+          "part": null,
+          "steps": [
+            {
+              "text": "Hold the lead with the pliers, a little away from the component's body.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Bend the free end with your finger, against the jaw.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Use the round outside of a jaw for a curve, or the edge for a sharper corner.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Check the fit against the board holes before you bend the other lead.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Bending right at the body. That can crack the seal where the lead goes in.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": [
+            {
+              "id": "lead-bend",
+              "title": "Leave a gap",
+              "caption": "Hold the lead between the body and the bend."
+            }
+          ]
+        },
+        {
+          "title": "Hold a lead while you solder",
+          "part": null,
+          "steps": [
+            {
+              "text": "Grip the lead between the component and the solder joint. The jaws draw off some of the heat.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Solder the joint, and hold still until it hardens.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Touching the iron to the jaws or the plastic handles.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": []
+        }
+      ],
+      "checks": [
+        {
+          "text": "The lead has a smooth bend, with no nick or flat spot.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "The closed tips meet evenly.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "text": "Counting on ESD handles alone without grounding yourself.",
+          "sources": [
+            "desco-esd-tools"
+          ]
+        },
+        {
+          "text": "Twisting hard with the tips, which can bend them out of line.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Using them as general pliers for screws, nuts or thick wire.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "unknowns": [
+        "The largest wire it is meant to bend",
+        "The electrical resistance of the handles"
+      ],
+      "figures": [
+        {
+          "id": "half-round",
+          "title": "The shape of the jaws",
+          "caption": "Cut through the jaws: flat, smooth faces inside and a round outside.",
+          "steps": [
+            4,
+            5
+          ]
+        },
+        {
+          "id": "esd-path",
+          "title": "How static drains away",
+          "caption": "The handles only help if you are grounded too.",
+          "steps": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knipex-12-52-195",
+      "part_number": "12 52 195",
+      "name": "PreciStrip16 Automatic Wire Stripper",
+      "status": "identified",
+      "category": "stripping",
+      "summary": "Strips the insulation off single wires in one squeeze and sets the cutting depth by itself. It also has a stop for repeat lengths and a small cutter on top.",
+      "use_for": [
+        "Stripping solid and stranded round wire from 28 to 6 AWG (0.08 to 16 mm²)",
+        "Many wires at one length, using the stop",
+        "Preparing wire ends for ferrules",
+        "Cutting stranded copper or aluminum wire up to 16 mm², or solid up to 6 mm²"
+      ],
+      "not_for": [
+        "THHN wire. KNIPEX's US page says it does not strip it.",
+        "Rubber cable or multi-layer solar cable",
+        "Cutting steel",
+        "Taking the outer jacket off a cable. Use the 16 30 135 on round cable.",
+        "Anything live. It is not insulated."
+      ],
+      "facts": [
+        {
+          "label": "Stripping range",
+          "value": "28 to 6 AWG (0.08 to 16 mm²)",
+          "sources": [
+            "knipex-1252195-manual",
+            "knipex-us-1252195"
+          ]
+        },
+        {
+          "label": "Cutter",
+          "value": "Stranded up to 16 mm² (6 AWG), solid up to 6 mm² (about 10 AWG)",
+          "sources": [
+            "knipex-1252195-manual"
+          ]
+        },
+        {
+          "label": "Length stop",
+          "value": "About 3 to 18 mm, or up to 20 mm with the stop removed",
+          "sources": [
+            "knipex-1252195-manual"
+          ]
+        },
+        {
+          "label": "Depth",
+          "value": "Automatic, with a wheel for fine changes",
+          "sources": [
+            "knipex-1252195-manual",
+            "knipex-1252195-pdf"
+          ]
+        },
+        {
+          "label": "Spare blades",
+          "value": "12 49 31",
+          "sources": [
+            "knipex-us-1252195",
+            "knipex-1252195-pdf"
+          ]
+        },
+        {
+          "label": "Blades for hard halogen-free wire",
+          "value": "12 49 32, for 4 to 16 mm²",
+          "sources": [
+            "knipex-1252195-manual"
+          ]
+        },
+        {
+          "label": "Spare length stop",
+          "value": "12 49 23",
+          "sources": [
+            "knipex-1252195-pdf"
+          ]
+        },
+        {
+          "label": "Length and weight",
+          "value": "195 mm (7 3/4 in), 180 g",
+          "sources": [
+            "knipex-1252195-pdf",
+            "knipex-us-1252195"
+          ]
+        },
+        {
+          "label": "Insulated to 1000 V",
+          "value": "No",
+          "sources": [
+            "knipex-us-1252195"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Switch off the power, confirm the wire is dead and put on eye protection.",
+          "sources": [
+            "knipex-us-1252195"
+          ]
+        },
+        {
+          "text": "Check the print on the wire. If it says THHN, use a different stripper.",
+          "sources": [
+            "knipex-us-1252195"
+          ]
+        },
+        {
+          "text": "Set the length stop to the strip length you need. For a ferrule, use the table under the crimpers.",
+          "sources": [
+            "knipex-1252195-manual",
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Start with the depth wheel at zero.",
+          "sources": [
+            "knipex-1252195-manual"
+          ]
+        },
+        {
+          "text": "Push the wire straight in until it touches the stop.",
+          "sources": [
+            "knipex-1252195-manual"
+          ]
+        },
+        {
+          "text": "Squeeze the handles firmly in one motion. The jaws hold the wire while the blades cut and pull the insulation off.",
+          "sources": [
+            "knipex-1252195-manual",
+            "knipex-1252195-pdf"
+          ]
+        },
+        {
+          "text": "Take the wire out and look at the strands.",
+          "sources": [
+            "knipex-1252195-manual"
+          ]
+        },
+        {
+          "text": "If insulation is left behind, turn the wheel one step toward plus for a deeper cut. If the copper is marked, turn it one step toward minus. Test on scrap after each step.",
+          "sources": [
+            "knipex-1252195-manual"
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "title": "KNIPEX Workshop TV: PreciStrip16 (3 min 46 s, in English)",
+          "url": "https://www.youtube.com/watch?v=bS5itUPlOsI",
+          "note": "This exact model, from KNIPEX. Close-ups show the wheel, the length stop and wire being handled."
+        }
+      ],
+      "checks": [
+        {
+          "text": "All the strands are there, with no nicks or scrapes.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "The insulation ends in a clean, square edge.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "The bare length matches the ferrule or the mark on the terminal.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "text": "Keeping the same wheel setting for a different insulation. Hard, soft, hot or cold insulation can need a new setting.",
+          "sources": [
+            "knipex-1252195-manual"
+          ]
+        },
+        {
+          "text": "Putting more than one wire in at a time.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Pulling the wire out while you squeeze.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Touching the blades when you change them. They are extremely sharp.",
+          "sources": [
+            "knipex-us-1252195"
+          ]
+        }
+      ],
+      "unknowns": [
+        "Whether it handles THWN-2 or other nylon-coated wire. THHN has a similar nylon skin, so test on scrap"
+      ],
+      "figures": [
+        {
+          "id": "auto-strip",
+          "title": "What one squeeze does",
+          "caption": "The jaws hold the wire. The blades cut the insulation and pull it off toward the end.",
+          "steps": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": "depth-wheel",
+          "title": "When to turn the wheel",
+          "caption": "Go one step at a time, and test on scrap after each step.",
+          "steps": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knipex-16-20-50-sb",
+      "part_number": "16 20 50 SB",
+      "name": "Folding Knife for Electricians",
+      "status": "identified",
+      "category": "knives",
+      "summary": "A pocket knife made for electrical work. The long straight edge does the general cutting, and a small notch near the handle scores cable jacket. The skill is in cutting shallow, so the wires inside stay whole. The SB only marks the retail packaging.",
+      "use_for": [
+        "Scoring and opening cable jacket",
+        "Slitting jacket lengthwise",
+        "Cutting cable ties, tape and packing straps",
+        "Sharpening pencils in the blade notch"
+      ],
+      "not_for": [
+        "Anything live. It is not insulated.",
+        "Prying, or pushing hard with the tip. Treat the blade as non-locking.",
+        "Stripping single wires. Use the 12 52 195 or another wire stripper."
+      ],
+      "size_table": {
+        "title": "The five parts of the knife",
+        "columns": [
+          "Part",
+          "Where",
+          "Use it for"
+        ],
+        "rows": [
+          [
+            "1. Diamond hole",
+            "Near the front of the blade",
+            "Pinching the blade to open and close it"
+          ],
+          [
+            "2. Tip",
+            "The very front, where the back curves down to the edge",
+            "Starting a shallow cut in tape or card"
+          ],
+          [
+            "3. Straight edge",
+            "From the tip back to the notch",
+            "Slitting jacket and general cutting"
+          ],
+          [
+            "4. Notch",
+            "The half-moon next to the handle",
+            "Scoring round cable jacket and sharpening pencils"
+          ],
+          [
+            "5. Ring",
+            "The end of the handle",
+            "Attaching a tether when you work up high"
+          ]
+        ],
+        "note": "The numbers match the first drawing. KNIPEX describes the diamond hole, the notch and the ring. The rest was read from KNIPEX's photos.",
+        "sources": [
+          "knipex-us-162050",
+          "knipex-photos-162050"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Blade",
+          "value": "Stainless steel, 80 mm (3 1/4 in), made in Solingen",
+          "sources": [
+            "knipex-162050",
+            "knipex-us-162050"
+          ]
+        },
+        {
+          "label": "Length",
+          "value": "120 mm folded, 7 3/4 in open",
+          "sources": [
+            "knipex-162050",
+            "knipex-us-catalog"
+          ]
+        },
+        {
+          "label": "Weight",
+          "value": "85 g",
+          "sources": [
+            "knipex-162050"
+          ],
+          "note": "The US page says 0.172 lb, about 78 g."
+        },
+        {
+          "label": "Lock",
+          "value": "Treat as non-locking",
+          "sources": [
+            "bladehq-162050",
+            "hausoftools-162050"
+          ],
+          "note": "KNIPEX doesn't say. Blade HQ lists it as a non-locking slip joint, and buyer reviews disagree. Test yours gently."
+        },
+        {
+          "label": "Tether point",
+          "value": "Ring at the end of the handle",
+          "sources": [
+            "knipex-us-162050"
+          ]
+        },
+        {
+          "label": "Insulated to 1000 V",
+          "value": "No",
+          "sources": [
+            "knipex-us-162050"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Switch off the power, confirm the cable is dead and put on eye protection.",
+          "sources": [
+            "knipex-us-162050"
+          ]
+        },
+        {
+          "text": "Open the blade fully and check how firmly it holds before you load it.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Wrap your fingers firmly around the handle.",
+          "sources": [
+            "mdc-knife"
+          ]
+        },
+        {
+          "text": "Cut away from your body and from the hand holding the work.",
+          "sources": [
+            "mdc-knife"
+          ]
+        },
+        {
+          "text": "Use light strokes. Two shallow passes are safer than one deep one.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Close the knife as soon as you finish. Don't walk around with it open.",
+          "sources": [
+            "mdc-knife"
+          ]
+        }
+      ],
+      "jobs": [
+        {
+          "title": "Open and close the blade",
+          "part": "1. Diamond hole",
+          "steps": [
+            {
+              "text": "Hold the handle in one hand, with your fingers clear of the slot the blade folds into.",
+              "sources": [
+                "mdc-knife"
+              ]
+            },
+            {
+              "text": "Pinch the blade at the diamond hole with your other hand and swing it open. KNIPEX shows it opened this way.",
+              "sources": [
+                "knipex-photos-162050"
+              ]
+            },
+            {
+              "text": "Open it all the way, until it stops.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "To close it, pinch the blade at the diamond hole again and fold it in slowly, with your fingers away from the edge.",
+              "sources": [
+                "knipex-us-162050",
+                "mdc-knife"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Pressing on the back of the blade while you cut. It can fold onto your fingers.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": [
+            {
+              "id": "knife-open",
+              "title": "Pinch the diamond",
+              "caption": "Keep your fingers clear of the slot."
+            }
+          ]
+        },
+        {
+          "title": "Take the jacket off a round cable",
+          "part": "4. Notch",
+          "steps": [
+            {
+              "text": "Mark how much jacket to remove.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Set the cable in the notch at the mark.",
+              "sources": [
+                "knipex-us-162050"
+              ]
+            },
+            {
+              "text": "Turn the knife slowly around the cable with light pressure. Score the jacket, but don't cut through it.",
+              "sources": [
+                "handyman-stripping"
+              ]
+            },
+            {
+              "text": "Bend the cable at the score until the jacket breaks, then bend it the other way.",
+              "sources": [
+                "handyman-stripping"
+              ]
+            },
+            {
+              "text": "Slide the jacket off and check every wire. If one is nicked, cut the cable back and start again.",
+              "sources": [
+                "handyman-stripping"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Pressing hard. A deep cut damages the insulation inside.",
+            "sources": [
+              "handyman-stripping"
+            ]
+          },
+          "figures": [
+            {
+              "id": "knife-notch",
+              "title": "Score the ring",
+              "caption": "Turn the knife around the cable. Don't cut all the way through."
+            },
+            {
+              "id": "jacket-off",
+              "title": "Bend, then slide",
+              "caption": "The jacket breaks at the score."
+            }
+          ]
+        },
+        {
+          "title": "Slit a jacket lengthwise",
+          "part": "3. Straight edge",
+          "steps": [
+            {
+              "text": "Score a ring where the slit should stop.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Lay the cable on a solid surface, with your other hand behind the blade.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Hold the blade nearly flat and draw a shallow cut from the ring to the end of the cable, away from yourself.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Spread the slit with your fingers and peel the jacket back to the ring.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Cut off the loose jacket, with the edge pointing away from the wires.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Cutting straight down. The edge goes into the wires before you feel it.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": [
+            {
+              "id": "slit-low",
+              "title": "Blade nearly flat",
+              "caption": "Cut away from yourself, with your other hand behind the blade."
+            }
+          ]
+        },
+        {
+          "title": "Cut a tie off a bundle",
+          "part": "3. Straight edge",
+          "steps": [
+            {
+              "text": "Find a spot where the tie is loose or bridges a gap.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Slide the blade under the tie, flat along the cables. KNIPEX shows it used this way.",
+              "sources": [
+                "knipex-photos-162050"
+              ]
+            },
+            {
+              "text": "Turn the edge up, away from the cables.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Lift gently until the tie parts.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Cutting down toward the cables. If the tie is too tight for the blade, use the 78 61 150 instead.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": [
+            {
+              "id": "tie-lift",
+              "title": "Edge up, away from the cables",
+              "caption": "Lift the blade until the tie parts."
+            }
+          ]
+        },
+        {
+          "title": "Open a box or cut a strap",
+          "part": "2. Tip",
+          "steps": [
+            {
+              "text": "Rest the front of the blade on the tape at a low angle. KNIPEX shows it on tape and on packing straps.",
+              "sources": [
+                "knipex-photos-162050"
+              ]
+            },
+            {
+              "text": "Pull along the seam with only the tip in the tape, so you don't cut what's inside.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "For a strap, stand to the side. It can spring back when it's cut.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Pulling the knife toward your leg or your other hand.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": []
+        },
+        {
+          "title": "Sharpen a pencil",
+          "part": "4. Notch",
+          "steps": [
+            {
+              "text": "Lay the pencil in the notch at a low angle, with its point facing away from you.",
+              "sources": [
+                "knipex-us-162050",
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Push the blade toward the point with your thumb. KNIPEX shows the thumb on the back of the blade.",
+              "sources": [
+                "knipex-photos-162050"
+              ]
+            },
+            {
+              "text": "Turn the pencil a little and repeat until the point is even.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Taking thick shavings. Thin ones leave a stronger point.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": [
+            {
+              "id": "pencil-notch",
+              "title": "Push away from you",
+              "caption": "Take thin shavings and turn the pencil."
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "text": "The insulation on the inner wires has no cuts or shine marks.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "The end of the jacket is square, with no loose flap.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "text": "Cutting through the jacket in one pass.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Using a dull blade. It needs more force, so it slips more easily.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Using the knife on single wires. A stripper is less likely to nick the copper.",
+          "sources": [
+            "handyman-stripping"
+          ]
+        },
+        {
+          "text": "Trying to catch a falling knife. Let it drop.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "unknowns": [
+        "Whether the blade locks",
+        "Exact steel grade",
+        "Cable sizes the notch fits"
+      ],
+      "figures": [
+        {
+          "id": "knife-parts",
+          "title": "The five parts of the knife",
+          "caption": "Our own simplified drawing, made after looking at photos of the knife. The handle is shortened to fit.",
+          "steps": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knipex-16-30-135-sb",
+      "part_number": "16 30 135 SB",
+      "name": "Cable Stripping Tool",
+      "status": "identified",
+      "category": "stripping",
+      "summary": "Takes the outer jacket off thick round cable. A lever holds the cable while a small blade, set to the jacket's thickness, cuts around it, along it or in a spiral.",
+      "use_for": [
+        "Round cable from 6 to 29 mm (1/4 to 1 1/8 in) across",
+        "Jackets of PVC, rubber, silicone or PTFE",
+        "Taking a jacket off the end of a cable",
+        "Opening a window in the middle of a cable"
+      ],
+      "not_for": [
+        "Anything live. It is not insulated.",
+        "Flat cable, such as common NM-B house wiring. It is made for round cable.",
+        "Stripping single small wires. Use a wire stripper.",
+        "Steel-armored cable, which KNIPEX doesn't list"
+      ],
+      "facts": [
+        {
+          "label": "Cable size",
+          "value": "6 to 29 mm (1/4 to 1 1/8 in) across",
+          "sources": [
+            "knipex-1630135",
+            "knipex-us-1630135"
+          ]
+        },
+        {
+          "label": "Jacket materials",
+          "value": "PVC, rubber, silicone, PTFE",
+          "sources": [
+            "knipex-1630135",
+            "knipex-us-1630135"
+          ]
+        },
+        {
+          "label": "Cuts",
+          "value": "Around, lengthwise and spiral",
+          "sources": [
+            "knipex-1630135",
+            "knipex-us-1630135"
+          ]
+        },
+        {
+          "label": "Blade depth",
+          "value": "Set by a knurled nut",
+          "sources": [
+            "knipex-1630135",
+            "knipex-us-1630135"
+          ],
+          "note": "KNIPEX gives no depth in mm, and no scale on the nut is mentioned."
+        },
+        {
+          "label": "Spare blade",
+          "value": "16 39 135",
+          "sources": [
+            "knipex-us-1630135",
+            "cableorganizer-1630135"
+          ],
+          "note": "CableOrganizer says a spare is stored in the handle. KNIPEX's pages don't mention it, so check yours."
+        },
+        {
+          "label": "Length and weight",
+          "value": "135 mm (5 1/2 in), 120 g",
+          "sources": [
+            "knipex-1630135"
+          ],
+          "note": "KNIPEX's US page says 0.215 lb, about 98 g."
+        },
+        {
+          "label": "Insulated to 1000 V",
+          "value": "No",
+          "sources": [
+            "knipex-us-1630135"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Switch off the power, confirm the cable is dead and put on eye protection.",
+          "sources": [
+            "knipex-us-1630135"
+          ]
+        },
+        {
+          "text": "Check that the cable is round and between 6 and 29 mm across.",
+          "sources": [
+            "knipex-1630135"
+          ]
+        },
+        {
+          "text": "Set the blade shallower than the jacket is thick, using the knurled nut.",
+          "sources": [
+            "knipex-1630135",
+            "engineerfix-1630135"
+          ]
+        },
+        {
+          "text": "Test on a scrap of the same cable. The cut should almost go through, so the jacket parts when you flex it.",
+          "sources": [
+            "engineerfix-1630135",
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Keep fingers away from the blade when you open the lever. It is extremely sharp.",
+          "sources": [
+            "knipex-us-1630135"
+          ]
+        }
+      ],
+      "jobs": [
+        {
+          "title": "Take the jacket off the end",
+          "part": null,
+          "steps": [
+            {
+              "text": "Mark how much jacket to remove.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Open the lever, set the cable in the hook at the mark, and let the lever close on it. It tightens itself.",
+              "sources": [
+                "knipex-1630135"
+              ]
+            },
+            {
+              "text": "Turn the tool around the cable, one or two full turns, for a clean ring.",
+              "sources": [
+                "knipex-1630135",
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Turn the tool body to switch the blade to a lengthwise cut.",
+              "sources": [
+                "knipex-1630135"
+              ]
+            },
+            {
+              "text": "Pull the tool from the ring to the end of the cable to slit the jacket.",
+              "sources": [
+                "engineerfix-1630135"
+              ]
+            },
+            {
+              "text": "Flex the cable to open the cuts, then peel the jacket off.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Cutting all the way through in one pass. The blade can nick the wires inside.",
+            "sources": [
+              "engineerfix-1630135"
+            ]
+          },
+          "figures": [
+            {
+              "id": "strip-ring",
+              "title": "Cut the ring",
+              "caption": "Turn the tool around the cable. The lever keeps it tight."
+            },
+            {
+              "id": "strip-slit",
+              "title": "Slit to the end",
+              "caption": "Switch the blade, then pull from the ring to the end."
+            }
+          ]
+        },
+        {
+          "title": "Open a window in the middle",
+          "part": null,
+          "steps": [
+            {
+              "text": "Cut a ring at each end of the section you want to remove.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Turn the tool body to set the blade for a spiral cut. KNIPEX doesn't publish the exact position, so find it on scrap first.",
+              "sources": [
+                "knipex-1630135",
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Turn the tool around the cable from one ring to the other. It cuts the jacket into a strip.",
+              "sources": [
+                "knipex-1630135"
+              ]
+            },
+            {
+              "text": "Peel the strip away and check the wires underneath.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Bending the cable sharply at the opening before you have checked the wires.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": []
+        }
+      ],
+      "videos": [
+        {
+          "title": "KNIPEX Latinoamérica: 16 30 135 (36 seconds, in Spanish)",
+          "url": "https://www.youtube.com/shorts/LdKLuT07OOo",
+          "note": "Shows the blade and nut, the lever closing on a cable, and the jacket coming off."
+        }
+      ],
+      "checks": [
+        {
+          "text": "The insulation on every inner wire is whole. If you see a nick or bare copper, cut the cable back and start again.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "The end of the jacket is square, with no loose flap.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "text": "Setting the depth on the real cable instead of a scrap.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Keeping the same depth for a different cable. Jacket thickness varies.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Pushing hard with a dull blade. Replace the blade instead.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Using it on flat cable, where the depth can't stay even.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "unknowns": [
+        "The deepest cut the blade can make",
+        "The exact body position for a spiral cut"
+      ],
+      "figures": [
+        {
+          "id": "strip-depth",
+          "title": "Set the depth to the jacket",
+          "caption": "The blade should stop just short of the wires inside.",
+          "steps": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knipex-08-22-185-s01",
+      "part_number": "08 22 185 S01",
+      "name": "Needle-Nose Combination Pliers, 2026 Limited Edition",
+      "status": "identified",
+      "category": "gripping and cutting",
+      "summary": "One pair of pliers for gripping, bending, pulling and cutting in tight spots. Each part of the jaws has its own job, so most of the skill is putting the work in the right place. Apart from its special handle colors, it does the same jobs as the standard 08 22 185.",
+      "use_for": [
+        "Everyday electrical and repair work where one tool has to grip, bend, pull and cut",
+        "Reaching into boxes and tight spots with the slim tips",
+        "Holding flat parts up to about 8 mm (5/16 in) thick",
+        "Turning small round or hex parts",
+        "Pulling nails and pins",
+        "Cutting copper cable, wire and nails within the limits under Specs"
+      ],
+      "not_for": [
+        "Anything live. It is not insulated.",
+        "Steel cable, screws or hardened bolts. KNIPEX gives no rating for them.",
+        "Nuts and bolts you want to keep in good shape. Use a wrench.",
+        "Stripping insulation. It has no stripping holes."
+      ],
+      "size_table": {
+        "title": "The five parts of the jaws",
+        "columns": [
+          "Part",
+          "Where",
+          "Use it for"
+        ],
+        "rows": [
+          [
+            "1. Tips",
+            "The very front",
+            "Picking up and placing small parts, and bending wire loops"
+          ],
+          [
+            "2. Gripping faces",
+            "The fine teeth behind the tips",
+            "Holding flat parts and wire"
+          ],
+          [
+            "3. Nail groove",
+            "The small hole about 3/8 in back from the tip",
+            "Holding and pulling nails, pins and small bolts"
+          ],
+          [
+            "4. Pipe grip",
+            "The large toothed oval",
+            "Turning small round or hex parts"
+          ],
+          [
+            "5. Cutting edges",
+            "The straight 5/8 in slot next to the joint",
+            "Cutting cable, wire and nails"
+          ]
+        ],
+        "note": "The numbers match the first drawing. KNIPEX describes the parts, and their positions were read from a photo of the actual tool on a 1/2 in grid. Distances are estimates.",
+        "sources": [
+          "knipex-us-0822185s01",
+          "knipex-blog-08185",
+          "tool-photos"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Hard wire",
+          "value": "Up to 1/8 in (3.0 mm)",
+          "sources": [
+            "knipex-us-0822185s01",
+            "knipex-0822185s01"
+          ]
+        },
+        {
+          "label": "Medium-hard wire, such as nails",
+          "value": "Up to 5/32 in (3.8 mm)",
+          "sources": [
+            "knipex-us-0822185s01",
+            "knipex-0822185s01"
+          ]
+        },
+        {
+          "label": "Stranded copper cable",
+          "value": "Up to 1/2 in (13 mm) across and 25 mm², about 4 AWG",
+          "sources": [
+            "knipex-us-0822185s01",
+            "knipex-0822185s01"
+          ],
+          "note": "Stay within both numbers. KNIPEX's US page gives the 1/2 in limit for aluminum too."
+        },
+        {
+          "label": "Flat parts",
+          "value": "Up to about 8 mm (5/16 in) thick",
+          "sources": [
+            "knipex-blog-08185"
+          ]
+        },
+        {
+          "label": "Pipe-grip opening",
+          "value": "About 1/4 in by 7/16 in with the jaws closed",
+          "sources": [
+            "tool-photos"
+          ],
+          "note": "Estimated from the grid photo. A part thinner than 1/4 in may stay loose there, so grip it farther forward."
+        },
+        {
+          "label": "Cutting edges",
+          "value": "5/8 in long, beveled, induction-hardened",
+          "sources": [
+            "knipex-us-0822185s01"
+          ],
+          "note": "KNIPEX's US page says about 64 HRC. Its main site says about 61."
+        },
+        {
+          "label": "Length and weight",
+          "value": "185 mm (7 1/4 in), 213 g",
+          "sources": [
+            "knipex-0822185s01"
+          ]
+        },
+        {
+          "label": "Insulated to 1000 V",
+          "value": "No",
+          "sources": [
+            "knipex-us-0822185s01"
+          ],
+          "note": "The product title on the same page says 1000V Insulated, but its specs say No and its warning says not to use it on live circuits. Trust the specs."
+        },
+        {
+          "label": "Handle clips",
+          "value": "Takes KNIPEXtend clips, two slots",
+          "sources": [
+            "knipex-0822185s01",
+            "knipex-us-0822185s01"
+          ]
+        },
+        {
+          "label": "Edition",
+          "value": "1 of 3, one per year",
+          "sources": [
+            "knipex-2026-edition",
+            "knipex-us-0822185s01"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Switch off the power, confirm the wire is dead and put on eye protection.",
+          "sources": [
+            "knipex-us-0822185s01"
+          ]
+        },
+        {
+          "text": "Pick the part of the jaws that fits the job, using the table above.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Seat the work fully in that part and keep the jaws as close to parallel as you can.",
+          "sources": [
+            "ccohs-pliers"
+          ]
+        },
+        {
+          "text": "Squeeze steadily. When you need force, pull the pliers toward you rather than pushing away.",
+          "sources": [
+            "ccohs-pliers"
+          ]
+        },
+        {
+          "text": "If the part slips or the jaws flex, stop and use a bigger or better-suited tool.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ],
+      "jobs": [
+        {
+          "title": "Place a small part in a tight spot",
+          "part": "1. Tips",
+          "steps": [
+            {
+              "text": "Hold the part near the very front of the jaws. KNIPEX shows the tips holding a ring in place on a bolt.",
+              "sources": [
+                "knipex-photos-0822185"
+              ]
+            },
+            {
+              "text": "Use only enough pressure to keep it from slipping.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Guide it into place, then finish with the proper driver or wrench.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Prying or twisting sideways with the tips.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": []
+        },
+        {
+          "title": "Bend a wire loop for a screw terminal",
+          "part": "1. Tips",
+          "steps": [
+            {
+              "text": "Use this for solid wire. Strip it to the length marked on the device.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Grip the bare end near the tips. Closer to the point makes a smaller loop.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Roll your wrist to curl the wire into a hook that just fits the screw.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Set the hook on the screw so it wraps clockwise. Tightening then pulls it closed.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Gently squeeze the loop shut around the screw, then tighten to the device's stated torque.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Bending wire that is too stiff for the tips. That can damage a long-nose tool.",
+            "sources": [
+              "reliableplant-pliers"
+            ]
+          },
+          "figures": [
+            {
+              "id": "loop",
+              "title": "Make the hook",
+              "caption": "Grip near the tips and roll your wrist."
+            },
+            {
+              "id": "hook-turn",
+              "title": "Set it clockwise",
+              "caption": "Tightening the screw then pulls the hook closed."
+            }
+          ]
+        },
+        {
+          "title": "Hold a flat part",
+          "part": "2. Gripping faces",
+          "steps": [
+            {
+              "text": "Check the thickness. About 8 mm (5/16 in) is the limit for a steady grip.",
+              "sources": [
+                "knipex-blog-08185"
+              ]
+            },
+            {
+              "text": "Lay the part flat between the gripping faces. Their curved shape holds it at three points, so it stays put.",
+              "sources": [
+                "knipex-us-0822185s01"
+              ]
+            },
+            {
+              "text": "Slide it as far back in the faces as it fits. You get more force with less squeeze.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "For anything you don't want marked, put tape or thin cardboard over it first.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Gripping polished or plated parts bare. The teeth leave marks.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": [
+            {
+              "id": "flat-grip",
+              "title": "Flat between the faces",
+              "caption": "Up to about 8 mm (5/16 in) thick."
+            }
+          ]
+        },
+        {
+          "title": "Twist wires together",
+          "part": "2. Gripping faces",
+          "steps": [
+            {
+              "text": "Check the wire connector's instructions first. Many say whether to twist beforehand.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Hold the stripped solid wires side by side with their ends even.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Grip the ends in the gripping faces and turn clockwise until they wrap evenly.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Trim the end square to the length the connector calls for.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Twisting so hard that the copper gets nicked or thinned.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": []
+        },
+        {
+          "title": "Pull a nail or pin",
+          "part": "3. Nail groove",
+          "steps": [
+            {
+              "text": "Set the nail crosswise in the groove, so it runs across the jaws.",
+              "sources": [
+                "knipex-blog-08185",
+                "knipex-photos-0822185"
+              ]
+            },
+            {
+              "text": "Clamp as low on the nail as you can.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Protect the surface with a scrap of wood or a putty knife.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Squeeze and roll the pliers onto the side of the jaw, so the curve lifts the nail.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Grip lower again and repeat until it comes out.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Squeezing with the cutting edges to pull, which can snip the nail off.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": [
+            {
+              "id": "nail-roll",
+              "title": "Clamp low, then roll",
+              "caption": "The side of the jaw acts as the pivot."
+            }
+          ]
+        },
+        {
+          "title": "Turn a round or hex part",
+          "part": "4. Pipe grip",
+          "steps": [
+            {
+              "text": "Seat the part in the toothed oval. Its uneven shape fits both round and hex parts.",
+              "sources": [
+                "knipex-us-0822185s01"
+              ]
+            },
+            {
+              "text": "Push it in until teeth touch on both sides. Parts thinner than about 1/4 in may need the gripping faces instead.",
+              "sources": [
+                "tool-photos"
+              ]
+            },
+            {
+              "text": "Squeeze firmly and turn, pulling the handles toward you.",
+              "sources": [
+                "ccohs-pliers"
+              ]
+            },
+            {
+              "text": "Reset your grip after each part-turn. Don't let the teeth skate.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Using it as a wrench on good nuts and bolts. It can round off the corners.",
+            "sources": [
+              "ccohs-pliers"
+            ]
+          },
+          "figures": [
+            {
+              "id": "hex-grip",
+              "title": "Seat it in the oval",
+              "caption": "Teeth should touch on both sides."
+            }
+          ]
+        },
+        {
+          "title": "Cut cable, wire or a nail",
+          "part": "5. Cutting edges",
+          "steps": [
+            {
+              "text": "Check the size and material against the limits under Specs.",
+              "sources": [
+                "knipex-us-0822185s01"
+              ]
+            },
+            {
+              "text": "Set the work close to the joint, where you have the most force. KNIPEX shows a nail cut this way.",
+              "sources": [
+                "knipex-photos-0822185",
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Hold the pliers at a right angle to it.",
+              "sources": [
+                "ccohs-pliers",
+                "reliableplant-pliers"
+              ]
+            },
+            {
+              "text": "Hold the loose end or point it at the floor. Short, hard pieces fly.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Squeeze in one steady motion until it parts.",
+              "sources": [
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Rocking the pliers or bending the wire back and forth to finish a cut.",
+            "sources": [
+              "reliableplant-pliers"
+            ]
+          },
+          "figures": [
+            {
+              "id": "cut-deep",
+              "title": "Cut close to the joint",
+              "caption": "The same squeeze cuts harder here."
+            }
+          ]
+        },
+        {
+          "title": "Trim a cable tie",
+          "part": "5. Cutting edges",
+          "steps": [
+            {
+              "text": "Pull the tie snug, but not so tight that it pinches the cable.",
+              "sources": [
+                "general-practice"
+              ]
+            },
+            {
+              "text": "Set the tail in the cutting edges, right against the tie's head, and cut. KNIPEX UK's video shows this job.",
+              "sources": [
+                "knipex-uk-video-0822185"
+              ]
+            },
+            {
+              "text": "Feel for a sharp stub and trim again if there is one. These edges are beveled, so they don't cut perfectly flush.",
+              "sources": [
+                "knipex-us-0822185s01",
+                "general-practice"
+              ]
+            }
+          ],
+          "avoid": {
+            "text": "Nicking the cable behind the tie.",
+            "sources": [
+              "general-practice"
+            ]
+          },
+          "figures": [
+            {
+              "id": "tie-trim",
+              "title": "Cut against the head",
+              "caption": "Leave no sharp stub."
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "title": "KNIPEX UK: 08 22 185 in action (14 seconds)",
+          "url": "https://www.youtube.com/watch?v=EQqodO33nNw",
+          "note": "The standard version of your pliers, trimming cable ties on a machine."
+        },
+        {
+          "title": "The Tool Review Channel: 08 26 185 (8 minutes)",
+          "url": "https://www.youtube.com/watch?v=uHt9mn93sUc",
+          "note": "A hands-on look at the insulated version, which has the same style of jaws. Its insulation does not apply to yours."
+        }
+      ],
+      "checks": [
+        {
+          "text": "The cut went through in one squeeze. If it needs more, the wire is too thick or too hard.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "The wire has no deep tooth marks where you gripped it. If it does, cut it back.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "The jaws open and close freely. Put a drop of oil on the joint now and then.",
+          "sources": [
+            "ccohs-pliers",
+            "reliableplant-pliers"
+          ]
+        },
+        {
+          "text": "The teeth are clean and the edges have no chips.",
+          "sources": [
+            "ccohs-pliers"
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "text": "Trusting the handles on live wires because a listing says insulated.",
+          "sources": [
+            "knipex-us-0822185s01"
+          ]
+        },
+        {
+          "text": "Cutting hard wire at the front of the edges, which takes more force and can damage them.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "Hammering with the pliers, or hitting them to force a cut.",
+          "sources": [
+            "ccohs-pliers",
+            "reliableplant-pliers"
+          ]
+        },
+        {
+          "text": "Adding a pipe to the handles for leverage.",
+          "sources": [
+            "ccohs-pliers",
+            "reliableplant-pliers"
+          ]
+        },
+        {
+          "text": "Cutting hardened wire past the rated size.",
+          "sources": [
+            "ccohs-pliers"
+          ]
+        }
+      ],
+      "unknowns": [
+        "The largest round or hex part the pipe grip can hold"
+      ],
+      "figures": [
+        {
+          "id": "zones",
+          "title": "The five parts of the jaws",
+          "caption": "Drawn from a photo of the actual tool. The numbers match the table below.",
+          "steps": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knipextend-clips",
+      "part_number": "00 61 10 and 00 62 10 TR",
+      "name": "KNIPEXtend handle clips",
+      "status": "identified",
+      "category": "accessories",
+      "summary": "Small clips that push into slots at the ends of KNIPEX's newer comfort handles. ColorCode Clips mark a tool by color. TetheredTool Clips add a metal ring for a safety lanyard, so a dropped tool doesn't fall when you work up high.",
+      "use_for": [
+        "ColorCode: marking whose tool it is, or what it is for",
+        "TetheredTool: tying a tool to a lanyard on a ladder, roof or lift"
+      ],
+      "not_for": [
+        "Holding a person. The tether system is for tools only, never fall protection for people.",
+        "Handles without the slots. Use the tether clip only on three-part comfort handles that have them.",
+        "Home-printed tether clips. Print color clips, and buy the ones that hold a load."
+      ],
+      "facts": [
+        {
+          "label": "Design file for your own clips",
+          "value": "KNIPEX offers 3D print data for the handle interface",
+          "sources": [
+            "knipex-3d-data",
+            "knipex-extend-faq"
+          ],
+          "note": "Free, but KNIPEX emails the link after you enter a name and email address. The terms allow personal use only and rule out commercial distribution."
+        },
+        {
+          "label": "SpringLock Clip",
+          "value": "A third clip type, with a leaf spring that opens the pliers for you. Listed as compatible with the 97 72 180.",
+          "sources": [
+            "knipex-us-extend",
+            "knipex-us-availability"
+          ]
+        },
+        {
+          "label": "Published clip dimensions",
+          "value": "None found",
+          "sources": [
+            "knipex-colorcode-pdf"
+          ],
+          "note": "The datasheet gives 122 x 59 x 20 mm and 10 g for the pack of 10, not for one clip."
+        },
+        {
+          "label": "ColorCode part numbers",
+          "value": "00 61 10 plus a color suffix, 10 per pack (CR is red)",
+          "sources": [
+            "knipex-colorcode-pdf"
+          ]
+        },
+        {
+          "label": "TetheredTool part number",
+          "value": "00 62 10 TR, 10 red clips",
+          "sources": [
+            "knipex-tether-manual"
+          ]
+        },
+        {
+          "label": "Tether load limit",
+          "value": "Use only with the 3.3 lb (1.5 kg) lanyard or adapter strap",
+          "sources": [
+            "knipex-tether-manual"
+          ],
+          "note": "The 13 lb (6 kg) versions are marked as not compatible with the clip."
+        }
+      ],
+      "steps": [
+        {
+          "text": "Check the slot and the clip for cracks, sharp edges or bending.",
+          "sources": [
+            "knipex-tether-manual"
+          ]
+        },
+        {
+          "text": "Push the tether clip into the handle slot from the inside, all the way in.",
+          "sources": [
+            "knipex-tether-manual"
+          ]
+        },
+        {
+          "text": "Pass the lanyard's loop end through the metal ring, pass the carabiner through the loop, and pull it tight.",
+          "sources": [
+            "knipex-tether-manual"
+          ]
+        },
+        {
+          "text": "Attach one tool per lanyard.",
+          "sources": [
+            "knipex-tether-manual"
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "text": "Check the clip and slot before each use, and again after any drop.",
+          "sources": [
+            "knipex-tether-manual"
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "text": "Using or modifying a damaged clip.",
+          "sources": [
+            "knipex-tether-manual"
+          ]
+        },
+        {
+          "text": "Tying a tool over 5 lb (2.26 kg) to your body. It has to be anchored to a structure.",
+          "sources": [
+            "knipex-tether-manual"
+          ]
+        }
+      ],
+      "unknowns": [
+        "Size, material and clip fit of a single ColorCode clip. The KNIPEX file or a caliper will settle the size."
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "compare-ferrule-crimpers",
+      "title": "97 72 180 or 97 53 04?",
+      "tools": [
+        "knipex-97-72-180",
+        "knipex-97-53-04"
+      ],
+      "answer": {
+        "text": "Both make a sound ferrule crimp when used correctly. The 97 53 04 is easier to get right, because it fits itself to the ferrule and won't open until the crimp is finished. The 97 72 180 is about half the weight and simpler, but choosing the die and squeezing fully are up to you.",
+        "sources": [
+          "general-practice"
+        ]
+      },
+      "table": {
+        "columns": [
+          "",
+          "97 72 180",
+          "97 53 04"
+        ],
+        "rows": [
+          [
+            "Choosing the size",
+            "You pick one of nine marked dies",
+            "It adjusts itself. Set the dial to 10, or to 16 for 16 mm²"
+          ],
+          [
+            "The crimp",
+            "Sleeve in the matching die, up to the collar, then squeeze fully",
+            "Sleeve in the opening, up to the collar, then squeeze until it lets go"
+          ],
+          [
+            "Crimp shape",
+            "U-shape, pressed in from one side",
+            "Square, pressed from four sides"
+          ],
+          [
+            "Knowing it's done",
+            "No ratchet mentioned, so you judge it",
+            "A ratchet holds until the crimp is complete"
+          ],
+          [
+            "Wire range",
+            "24 to 6 AWG (0.25 to 16 mm²)",
+            "28 to 6 AWG (0.08 to 16 mm²)"
+          ],
+          [
+            "Two wires in one ferrule",
+            "KNIPEX gives no rating",
+            "Up to 2 x 6 mm² (2 x 10 AWG)"
+          ],
+          [
+            "In the terminal",
+            "Lay the crimped face flat on the contact",
+            "Good contact in square and rectangular openings. A large one may not fit a round opening"
+          ],
+          [
+            "Size and weight",
+            "180 mm, 242 g",
+            "180 mm, 459 g"
+          ],
+          [
+            "Live work",
+            "Never. Not insulated",
+            "Never. Not insulated"
+          ]
+        ],
+        "note": "Notes on where sources disagree are under each tool's specs.",
+        "sources": [
+          "knipex-9772180",
+          "knipex-9772180-pdf",
+          "knipex-us-catalog",
+          "knipex-975304",
+          "knipex-975304-pdf",
+          "element14-975304",
+          "phoenix-ferrules",
+          "weidmuller-shapes",
+          "wago-ferrules"
+        ]
+      },
+      "choose": [
+        {
+          "tool": "knipex-97-53-04",
+          "when": [
+            "You have many ferrules to do, or several sizes",
+            "You're new to ferrules, or others will use the tool",
+            "You need twin ferrules or wire finer than 24 AWG"
+          ]
+        },
+        {
+          "tool": "knipex-97-72-180",
+          "when": [
+            "You do a few ferrules now and then",
+            "You want the lighter tool in your bag",
+            "The terminal opening is round and a square crimp won't go in. Test the fit first"
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "id": "crimp-shapes",
+          "title": "What each crimp looks like, end on",
+          "caption": "The 97 72 180 presses in from one side. The 97 53 04 presses from four."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-crimping",
+      "title": "Crimping",
+      "description": "Putting ferrules on stranded wire",
+      "tools": [
+        "knipex-97-72-180",
+        "knipex-97-53-04"
+      ]
+    },
+    {
+      "id": "group-gripping-cutting",
+      "title": "Gripping and cutting",
+      "description": "Holding, bending, pulling and cutting",
+      "tools": [
+        "knipex-08-22-185-s01",
+        "knipex-34-22-130-esd",
+        "knipex-78-61-125",
+        "knipex-78-61-150"
+      ]
+    },
+    {
+      "id": "group-stripping",
+      "title": "Stripping and knives",
+      "description": "Taking insulation off wire and jackets off cable",
+      "tools": [
+        "knipex-12-52-195",
+        "knipex-16-30-135-sb",
+        "knipex-16-20-50-sb"
+      ]
+    },
+    {
+      "id": "group-accessories",
+      "title": "Clips and tethers",
+      "description": "Add-ons for the handles",
+      "tools": [
+        "knipextend-clips"
+      ]
+    },
+    {
+      "id": "group-wire-reference",
+      "title": "Wire reference",
+      "description": "Colors, gauges and planning numbers",
+      "tools": [],
+      "references": [
+        "ref-ferrule-colors",
+        "ref-wire-gauge",
+        "ref-house-circuits",
+        "ref-wire-colors",
+        "ref-voltage-drop"
+      ]
+    }
+  ],
+  "colors": {
+    "White": "#FFFFFF",
+    "Gray": "#8E9396",
+    "Red": "#C8241C",
+    "Black": "#1B1B1B",
+    "Blue": "#1F5FAE",
+    "Yellow": "#F2C500",
+    "Turquoise": "#2BB0A6",
+    "Orange": "#EE7A1A",
+    "Green": "#2E8B45",
+    "Brown": "#6F4426",
+    "Ivory": "#EFE3BF",
+    "Beige": "#D3BC8D",
+    "Olive": "#6E7038",
+    "Violet": "#7B4A9C",
+    "Pink": "#EE9DB5",
+    "Light blue": "#86BFE6",
+    "Green-yellow": "#2E8B45/#F2C500",
+    "Bare copper": "#C98B4B"
+  },
+  "references": [
+    {
+      "id": "ref-ferrule-colors",
+      "title": "Ferrule colors",
+      "summary": "The collar color tells you the wire size, but three color systems are in use and colors repeat. Read the size on the pack first, then use the color to sort.",
+      "tables": [
+        {
+          "title": "Color by size",
+          "columns": [
+            "Size (mm²)",
+            "AWG",
+            "DIN / UL",
+            "French",
+            "German"
+          ],
+          "visual": {
+            "2": "ferrule",
+            "3": "ferrule",
+            "4": "ferrule"
+          },
+          "rows": [
+            [
+              "0.14",
+              "26",
+              "Gray",
+              "Brown",
+              "Gray"
+            ],
+            [
+              "0.25",
+              "24",
+              "Yellow or light blue",
+              "Violet",
+              "Light blue"
+            ],
+            [
+              "0.34",
+              "22",
+              "Turquoise",
+              "Pink",
+              "Turquoise"
+            ],
+            [
+              "0.5",
+              "20",
+              "White",
+              "White",
+              "Orange"
+            ],
+            [
+              "0.75",
+              "18",
+              "Gray",
+              "Blue",
+              "White"
+            ],
+            [
+              "1",
+              "18",
+              "Red",
+              "Red",
+              "Yellow"
+            ],
+            [
+              "1.5",
+              "16",
+              "Black",
+              "Black",
+              "Red"
+            ],
+            [
+              "2.5",
+              "14",
+              "Blue",
+              "Gray",
+              "Blue"
+            ],
+            [
+              "4",
+              "12",
+              "Gray",
+              "Orange",
+              "Gray"
+            ],
+            [
+              "6",
+              "10",
+              "Yellow",
+              "Green",
+              "Black"
+            ],
+            [
+              "10",
+              "8",
+              "Red",
+              "Brown",
+              "Ivory"
+            ],
+            [
+              "16",
+              "6",
+              "Blue",
+              "Ivory",
+              "Green"
+            ],
+            [
+              "25",
+              "4",
+              "Yellow",
+              "Black",
+              "Brown"
+            ],
+            [
+              "35",
+              "2",
+              "Red",
+              "Red",
+              "Beige"
+            ],
+            [
+              "50",
+              "1/0",
+              "Blue",
+              "Blue",
+              "Olive"
+            ]
+          ],
+          "note": "DIN is DIN 46228-4, which Phoenix Contact lists together with UL 486F. French is NF C 63-023. The 0.14 to 0.34 colors aren't in the DIN standard, and sources disagree on them: for 0.25, Phoenix Contact's own guides list both yellow and light blue. Screen colors are close matches, not official color values.",
+          "sources": [
+            "phoenix-ferrules",
+            "phoenix-color-table",
+            "stex24-ferrules",
+            "termnex-chart"
+          ]
+        }
+      ],
+      "points": [
+        {
+          "text": "Black means 1.5 mm² in DIN, 6 mm² in German and 25 mm² in French. Check which system a pack uses before you mix it with others.",
+          "sources": [
+            "phoenix-ferrules",
+            "stex24-ferrules"
+          ]
+        },
+        {
+          "text": "DIN repeats its colors from 2.5 mm² up: blue, gray, yellow, red, then blue again. Matching colors are far apart in size, so the collar's size settles it.",
+          "sources": [
+            "phoenix-ferrules"
+          ]
+        },
+        {
+          "text": "For your own drawings and labels, pick DIN and write the size next to the color.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ref-wire-gauge",
+      "title": "Wire gauge chart",
+      "summary": "A smaller AWG number means a thicker wire. Going down three numbers doubles the copper. Going down six doubles the diameter.",
+      "tables": [
+        {
+          "title": "Copper wire sizes",
+          "columns": [
+            "AWG",
+            "Drawn to scale",
+            "Diameter",
+            "Area (mm²)",
+            "Ohms per 1,000 ft",
+            "Ferrule (mm²)"
+          ],
+          "visual": {
+            "1": "dot",
+            "5": "ferrule"
+          },
+          "rows": [
+            [
+              "28",
+              "0.32",
+              "0.013 in, 0.32 mm",
+              "0.081",
+              "64.9",
+              "None listed"
+            ],
+            [
+              "26",
+              "0.40",
+              "0.016 in, 0.40 mm",
+              "0.129",
+              "40.8",
+              "None listed"
+            ],
+            [
+              "24",
+              "0.51",
+              "0.020 in, 0.51 mm",
+              "0.205",
+              "25.7",
+              "0.25 yellow or light blue"
+            ],
+            [
+              "22",
+              "0.64",
+              "0.025 in, 0.64 mm",
+              "0.326",
+              "16.1",
+              "0.34 turquoise"
+            ],
+            [
+              "20",
+              "0.81",
+              "0.032 in, 0.81 mm",
+              "0.518",
+              "10.2",
+              "0.5 white"
+            ],
+            [
+              "18",
+              "1.02",
+              "0.040 in, 1.02 mm",
+              "0.823",
+              "6.38",
+              "0.75 gray or 1 red"
+            ],
+            [
+              "16",
+              "1.29",
+              "0.051 in, 1.29 mm",
+              "1.31",
+              "4.02",
+              "1.5 black"
+            ],
+            [
+              "14",
+              "1.63",
+              "0.064 in, 1.63 mm",
+              "2.08",
+              "2.52",
+              "2.5 blue"
+            ],
+            [
+              "12",
+              "2.05",
+              "0.081 in, 2.05 mm",
+              "3.31",
+              "1.59",
+              "4 gray"
+            ],
+            [
+              "10",
+              "2.59",
+              "0.102 in, 2.59 mm",
+              "5.26",
+              "0.999",
+              "6 yellow"
+            ],
+            [
+              "8",
+              "3.26",
+              "0.128 in, 3.26 mm",
+              "8.37",
+              "0.628",
+              "10 red"
+            ],
+            [
+              "6",
+              "4.12",
+              "0.162 in, 4.12 mm",
+              "13.3",
+              "0.395",
+              "16 blue"
+            ],
+            [
+              "4",
+              "5.19",
+              "0.204 in, 5.19 mm",
+              "21.2",
+              "0.248",
+              "25 yellow"
+            ],
+            [
+              "2",
+              "6.54",
+              "0.258 in, 6.54 mm",
+              "33.6",
+              "0.156",
+              "35 red"
+            ],
+            [
+              "1/0",
+              "8.25",
+              "0.325 in, 8.25 mm",
+              "53.5",
+              "0.0983",
+              "50 blue"
+            ],
+            [
+              "2/0",
+              "9.27",
+              "0.365 in, 9.27 mm",
+              "67.4",
+              "0.078",
+              "None listed"
+            ],
+            [
+              "4/0",
+              "11.68",
+              "0.460 in, 11.68 mm",
+              "107",
+              "0.049",
+              "None listed"
+            ]
+          ],
+          "note": "For solid copper at 68°F (20°C). The circles share one scale but aren't life size. Stranded wire of the same gauge is a little thicker. The ferrule is the nearest metric size with its DIN color, and applies to stranded wire only.",
+          "sources": [
+            "hyperphysics-awg",
+            "termnex-chart",
+            "phoenix-ferrules"
+          ]
+        }
+      ],
+      "points": [
+        {
+          "text": "Metric wire is named by its copper area in mm², so a bigger number is a thicker wire. AWG runs the other way.",
+          "sources": [
+            "general-practice"
+          ]
+        },
+        {
+          "text": "The KNIPEX crimpers here stop at 6 AWG, or 16 mm².",
+          "sources": [
+            "knipex-9772180",
+            "knipex-us-975304"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ref-house-circuits",
+      "title": "House circuits and cable",
+      "summary": "Which copper wire usually goes with which breaker in a US house, and what the cable jacket color tells you. Use it for planning, and have a licensed electrician confirm the final sizes.",
+      "figures": [
+        {
+          "id": "cable-parts",
+          "title": "What 12/2 with ground means",
+          "caption": "12 AWG wire, two insulated wires, plus a bare ground that isn't counted."
+        }
+      ],
+      "tables": [
+        {
+          "title": "Copper wire, breaker and jacket",
+          "columns": [
+            "Wire (AWG)",
+            "Usual breaker",
+            "NM-B jacket",
+            "Typical use"
+          ],
+          "visual": {
+            "2": "cable"
+          },
+          "rows": [
+            [
+              "14",
+              "15 A",
+              "White",
+              "Lights and general outlets"
+            ],
+            [
+              "12",
+              "20 A",
+              "Yellow",
+              "Kitchen, bath and outdoor outlets"
+            ],
+            [
+              "10",
+              "30 A",
+              "Orange",
+              "Dryer, water heater, air conditioner"
+            ],
+            [
+              "8",
+              "40 A",
+              "No color code",
+              "Smaller ranges and cooktops, 240 V"
+            ],
+            [
+              "6",
+              "50 A",
+              "No color code",
+              "Ranges and EV chargers, 240 V"
+            ]
+          ],
+          "note": "15, 20 and 30 A are the usual limits for 14, 12 and 10 AWG copper under NEC 240.4(D). NM-B uses the 60°C ratings: 40 A for 8 AWG and 55 A for 6 AWG. These came from trade sources, not the printed code. Heat, bundled cables, long runs, motors and the appliance's own label can all change the size.",
+          "sources": [
+            "encore-ampacity",
+            "elliott-ampacity",
+            "jaspector-irc",
+            "handyman-gauge",
+            "nema-nmb"
+          ]
+        }
+      ],
+      "points": [
+        {
+          "text": "Jacket colors are voluntary and began in 2001, so older cable may not match. The size printed on the jacket is what counts.",
+          "sources": [
+            "nema-nmb"
+          ]
+        },
+        {
+          "text": "Don't put 14 AWG wire on a 20 A circuit. One thin section is enough to make it unsafe.",
+          "sources": [
+            "jaspector-irc"
+          ]
+        },
+        {
+          "text": "The 2026 NEC adds 10 A circuits on 16 AWG copper, mainly for lighting and not for outlets. Check whether your city has adopted it.",
+          "sources": [
+            "iaei-10amp"
+          ]
+        },
+        {
+          "text": "NM-B is for dry indoor spaces. UF cable is made for burial and damp places.",
+          "sources": [
+            "homedepot-cable"
+          ]
+        },
+        {
+          "text": "In 14/3, the 3 means three insulated wires. The ground isn't counted.",
+          "sources": [
+            "iaei-cable",
+            "homedepot-cable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ref-wire-colors",
+      "title": "Wire insulation colors",
+      "summary": "What each wire color usually means in US and European wiring. Color is a clue, not proof, so test a wire before you touch it.",
+      "tables": [
+        {
+          "title": "Color by job",
+          "columns": [
+            "Job",
+            "US",
+            "Europe (IEC)"
+          ],
+          "visual": {
+            "1": "wire",
+            "2": "wire"
+          },
+          "rows": [
+            [
+              "Hot, 120 V",
+              "Black",
+              "Brown"
+            ],
+            [
+              "Second hot, 240 V",
+              "Red",
+              "Black or gray"
+            ],
+            [
+              "Neutral",
+              "White or gray",
+              "Blue"
+            ],
+            [
+              "Ground",
+              "Bare copper, green or green-yellow",
+              "Green-yellow"
+            ],
+            [
+              "DC positive",
+              "Red",
+              "Brown"
+            ],
+            [
+              "DC negative",
+              "Black",
+              "Gray, or blue if grounded"
+            ]
+          ],
+          "note": "European homes run at 230 V, so match the job rather than the voltage. The black and gray hots there belong to three-phase supplies. The US DC row is common custom, not a rule.",
+          "sources": [
+            "expertce-colors",
+            "allaboutcircuits-colors"
+          ]
+        }
+      ],
+      "points": [
+        {
+          "text": "The NEC sets the neutral and ground colors. Black and red for hot wires are custom.",
+          "sources": [
+            "expertce-colors"
+          ]
+        },
+        {
+          "text": "Blue is a neutral in Europe but can be a hot wire in the US. Check imported lights and equipment.",
+          "sources": [
+            "allaboutcircuits-colors"
+          ]
+        },
+        {
+          "text": "A white wire in a cable can be used as a hot if it's permanently re-marked, so white doesn't always mean neutral.",
+          "sources": [
+            "expertce-colors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ref-voltage-drop",
+      "title": "How far a wire can run",
+      "summary": "Long, thin wire loses voltage, which dims lights. It matters most at 12 and 24 V, such as LED strip lighting. These are the longest one-way runs that keep the loss to 3%.",
+      "tables": [
+        {
+          "title": "Longest run at 3% loss",
+          "columns": [
+            "AWG",
+            "12 V, 60 W",
+            "24 V, 60 W",
+            "24 V, 120 W",
+            "120 V, 12 A"
+          ],
+          "rows": [
+            [
+              "18",
+              "5 ft",
+              "22 ft",
+              "11 ft",
+              "Too thin"
+            ],
+            [
+              "16",
+              "8 ft",
+              "35 ft",
+              "17 ft",
+              "Too thin"
+            ],
+            [
+              "14",
+              "14 ft",
+              "57 ft",
+              "28 ft",
+              "59 ft"
+            ],
+            [
+              "12",
+              "22 ft",
+              "90 ft",
+              "45 ft",
+              "94 ft"
+            ],
+            [
+              "10",
+              "36 ft",
+              "144 ft",
+              "72 ft",
+              "150 ft"
+            ]
+          ],
+          "note": "Calculated from the gauge chart: feet = 1,000 x allowed volts lost / (2 x amps x ohms per 1,000 ft). For copper at 68°F with the whole load at the far end, rounded down. Warmer wire loses more. 'Too thin' means the wire is below 14 AWG, the usual minimum for this load.",
+          "sources": [
+            "hyperphysics-awg",
+            "eepower-drop"
+          ]
+        }
+      ],
+      "points": [
+        {
+          "text": "The 3% figure is a recommendation in the NEC, not a requirement for ordinary circuits. The note also suggests 5% for the feeder and circuit together.",
+          "sources": [
+            "eepower-drop"
+          ]
+        },
+        {
+          "text": "Going from 12 V to 24 V at the same wattage lets the wire run four times as far.",
+          "sources": [
+            "eepower-drop"
+          ]
+        },
+        {
+          "text": "Check the light maker's own limits as well. An LED strip also loses voltage along its own length.",
+          "sources": [
+            "general-practice"
+          ]
+        }
+      ]
+    }
+  ]
+}
