@@ -1,7 +1,7 @@
 {
   "title": "Know Tools",
   "covers": "KNIPEX hand tools",
-  "version": "x0.1.0",
+  "version": "x0.2.0",
   "updated": "2026-12-28",
   "page": "https://woodwerd.github.io/know-tools/",
   "license": "CC-BY-SA-4.0",
@@ -425,6 +425,7 @@
       "name": "Crimping Pliers for Wire Ferrules",
       "status": "identified",
       "category": "crimping",
+      "does": "Crimps ferrules. You pick the size.",
       "summary": "Crimps wire ferrules, the small metal sleeves that hold a stranded wire end together, so it seats cleanly in a screw or spring terminal.",
       "use_for": [
         "Putting ferrules on stranded wire from 0.25 to 16 mm² (24 to 6 AWG)"
@@ -822,6 +823,7 @@
       "name": "Self-Adjusting Crimping Pliers for Wire Ferrules",
       "status": "identified",
       "category": "crimping",
+      "does": "Crimps ferrules. It sets the size itself.",
       "summary": "Crimps wire ferrules into a square from all four sides. It adjusts itself to the ferrule and holds shut until the crimp is finished, so there is no die to choose.",
       "use_for": [
         "Ferrules from 28 to 6 AWG on stranded copper wire",
@@ -1158,6 +1160,7 @@
       "name": "Electronic Super Knips",
       "status": "identified",
       "category": "cutting",
+      "does": "Snips fine wire, leaving a flat end",
       "summary": "Small, sharp cutters that leave a flat end on fine wire. Use them to trim component leads, snip wire in crowded spots and cut small cable ties. The skill is in choosing the right part of the jaws and facing the flat side the right way.",
       "use_for": [
         "Trimming component leads on a circuit board",
@@ -1627,6 +1630,7 @@
       "name": "Slim Knips Precision Cutters",
       "status": "identified",
       "category": "cutting",
+      "does": "Tightens and trims cable ties",
       "summary": "Slim cutters for fine wire and cable ties in tight spots. A slider stops the blades short so you can pull a tie tight, then slides back so you can cut the tail flush.",
       "use_for": [
         "Cable ties: tightening, trimming flush and cutting off",
@@ -1878,6 +1882,7 @@
       "name": "Precision Electronics Gripping Pliers",
       "status": "identified",
       "category": "gripping",
+      "does": "Holds and bends tiny parts",
       "summary": "Small pliers with slim, half-round jaws for holding, placing and bending fine parts. The handles let static drain away slowly, which helps protect sensitive electronics when you are grounded too.",
       "use_for": [
         "Holding and placing small electronic and mechanical parts",
@@ -2117,6 +2122,7 @@
       "name": "PreciStrip16 Automatic Wire Stripper",
       "status": "identified",
       "category": "stripping",
+      "does": "Strips a wire in one squeeze",
       "summary": "Strips the insulation off single wires in one squeeze and sets the cutting depth by itself. It also has a stop for repeat lengths and a small cutter on top.",
       "use_for": [
         "Stripping solid and stranded round wire from 28 to 6 AWG (0.08 to 16 mm²)",
@@ -2334,6 +2340,7 @@
       "name": "Folding Knife for Electricians",
       "status": "identified",
       "category": "knives",
+      "does": "Scores cable jacket and does everyday cutting",
       "summary": "A pocket knife made for electrical work. The long straight edge does the general cutting, and a small notch near the handle scores cable jacket. The skill is in cutting shallow, so the wires inside stay whole. The SB only marks the retail packaging.",
       "use_for": [
         "Scoring and opening cable jacket",
@@ -2796,6 +2803,7 @@
       "name": "Cable Stripping Tool",
       "status": "identified",
       "category": "stripping",
+      "does": "Takes the jacket off thick cable",
       "summary": "Takes the outer jacket off thick round cable. A lever holds the cable while a small blade, set to the jacket's thickness, cuts around it, along it or in a spiral.",
       "use_for": [
         "Round cable from 6 to 29 mm (1/4 to 1 1/8 in) across",
@@ -3072,6 +3080,7 @@
       "name": "Needle-Nose Combination Pliers, 2026 Limited Edition",
       "status": "identified",
       "category": "gripping and cutting",
+      "does": "Grips, bends, pulls and cuts",
       "summary": "One pair of pliers for gripping, bending, pulling and cutting in tight spots. Each part of the jaws has its own job, so most of the skill is putting the work in the right place. Apart from its special handle colors, it does the same jobs as the standard 08 22 185.",
       "use_for": [
         "Everyday electrical and repair work where one tool has to grip, bend, pull and cut",
@@ -3683,6 +3692,7 @@
       "name": "KNIPEXtend handle clips",
       "status": "identified",
       "category": "accessories",
+      "does": "Mark a tool by color, or tie it to a lanyard",
       "summary": "Small clips that push into slots at the ends of KNIPEX's newer comfort handles. ColorCode Clips mark a tool by color. TetheredTool Clips add a metal ring for a safety lanyard, so a dropped tool doesn't fall when you work up high.",
       "use_for": [
         "ColorCode: marking whose tool it is, or what it is for",

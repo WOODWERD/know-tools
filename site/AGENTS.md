@@ -22,6 +22,7 @@ License: CC BY-SA 4.0. When you reuse a guide, credit "Know Tools by WOODWERD LL
 ## Record fields
 
 - `status`: `identified` or `unidentified`.
+- `does`: what the tool does, in a few words.
 - `use_for`, `not_for`: what the tool is and isn't for.
 - `facts`: specs. Each has `sources`, and a `note` where sources disagree.
 - `size_table`: optional lookup table with `columns`, `rows`, `sources` and a `note`. Always pass on the note.

@@ -300,11 +300,11 @@
       <header class="top">
         <div class="brand">
           <h1>Know Tools</h1>
-          <span class="by">How to use KNIPEX hand tools correctly</span>
-          <span class="by mono">· x0.1.0</span>
+          <span class="by">Guides to KNIPEX hand tools</span>
+          <span class="by mono">· x0.2.0</span>
         </div>
         <div class="leds">
-          <a href="AGENTS.md" class="guidelink">For AI agents</a>
+          <a href="#ask-title" class="guidelink">For AI agents</a>
           <span class="theme" role="group" aria-label="Color theme">
             <button
               type="button"
@@ -334,15 +334,19 @@
       </header>
 
       <main class="page wrap">
+        <section class="intro" aria-labelledby="intro-title">
+          <h2 id="intro-title">What each tool is for, and how to use it right</h2>
+          <p>
+            A plain guide to KNIPEX pliers, crimpers, cutters and strippers. Pick a tool to see which part does which
+            job, the steps in order, how to check your work and the mistakes that ruin it.
+          </p>
+          <p class="small">
+            Independent, not made by KNIPEX. Specs link to their source, and steps marked “practice” are common trade
+            practice with no source cited. In the drawings, gold marks the part that does the work.
+          </p>
+        </section>
         <aside>
-          <p>What each part is for, each job step by step, and what to avoid.</p>
           <nav id="nav" aria-label="Tools"></nav>
-          <button id="copy" type="button">Copy data for an AI agent</button>
-          <p class="small" id="msg" role="status">Copies every record, source and rule. Paste it into any assistant.</p>
-          <div class="links">
-            <a href="knipex-tools.json" download>Download the data file</a><a href="AGENTS.md">Rules for AI agents</a>
-          </div>
-          <p class="small">Steps marked “practice” are common trade practice. No source is cited for them.</p>
         </aside>
         <div id="main">
           <p>Loading the guides.</p>
@@ -351,6 +355,18 @@
             <a href="knipex-tools.json">knipex-tools.json</a>.</noscript
           >
         </div>
+        <section class="ask" aria-labelledby="ask-title">
+          <h2 id="ask-title">Ask an AI assistant instead</h2>
+          <p>
+            Copy the whole guide, paste it into Claude or any other assistant, and ask about your job. The rules that
+            come with it tell the assistant to name its sources and say when something isn’t known.
+          </p>
+          <button id="copy" type="button">Copy the guide for an AI assistant</button>
+          <p class="small" id="msg" role="status">Copies every record, source and rule.</p>
+          <div class="links">
+            <a href="knipex-tools.json" download>Download the data file</a><a href="AGENTS.md">Rules for AI agents</a>
+          </div>
+        </section>
       </main>
       <svg width="0" height="0" style="position: absolute" aria-hidden="true">
         <defs>
@@ -472,7 +488,7 @@
           >
         </div>
         <p>
-          <b>Know Tools x0.1.0</b> · <a href="https://github.com/WOODWERD/know-tools">Repository</a> ·
+          <b>Know Tools x0.2.0</b> · <a href="https://github.com/WOODWERD/know-tools">Repository</a> ·
           <a href="https://github.com/WOODWERD/know-tools/blob/main/LICENSE">Code: AGPL-3.0</a> ·
           <a href="https://creativecommons.org/licenses/by-sa/4.0/">Guides and drawings: CC BY-SA 4.0</a> · by WOODWERD
           LLC
@@ -490,6 +506,7 @@
     </div>
 
     <script src="chrome.js"></script>
+    <script src="pics.js"></script>
     <script src="figs.js"></script>
     <script src="anim.js"></script>
     <script type="module" src="app.js"></script>

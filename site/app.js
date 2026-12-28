@@ -1,6 +1,6 @@
 // Copyright (C) 2026 WOODWERD LLC. SPDX-License-Identifier: AGPL-3.0-only
-// Draws the whole page from knipex-tools.json. Needs figs.js and anim.js first.
-/* global N, fig, startCrimp */
+// Draws the whole page from knipex-tools.json. Needs pics.js, figs.js and anim.js first.
+/* global N, fig, pic, startCrimp */
 const D = await (await fetch('knipex-tools.json')).json(),
   e = (s) => String(s).replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';'),
   name = (k) =>
@@ -26,8 +26,14 @@ const D = await (await fetch('knipex-tools.json')).json(),
     t.jobs
       ? `<h3>Jobs, one by one</h3>${t.jobs.map((j) => `<details class="job"><summary><h4>${e(j.title)}</h4>${j.part ? `<span class="small">Use part ${e(j.part)}</span>` : ''}</summary><div class="${j.figures.length ? 'jb' : ''}"><div><ol>${items(j.steps)}</ol><p class="av"><b>Avoid:</b> ${e(j.avoid.text)}${src(j.avoid.sources)}</p></div>${j.figures.length ? `<div class="jf">${j.figures.map(one).join('')}</div>` : ''}</div></details>`).join('')}`
       : '',
+  // One closed row: the picture, what it is, what it does and its number
+  row = (id, title, line, number = '') =>
+    `<summary>${pic(id)}<span class="rt"><h3 class="tn">${e(title)}</h3>${line ? `<span class="does">${e(line)}</span>` : ''}${number ? `<span class="pn">${e(number)}</span>` : ''}</span></summary>`,
+  // The same in the list on the left, with what it does first
+  link = (id, line, small = '') =>
+    `<a href="#${id}">${pic(id)}<span><b>${e(line)}</b>${small ? `<span class="pn">${e(small)}</span>` : ''}</span></a>`,
   cmp = (c) =>
-    `<details class="tool" id="${c.id}"><summary><span class="pn">Compare</span><h3 class="tn">${e(c.title)}</h3></summary><article><p class="sum">${e(c.answer.text)}</p><h3>Side by side</h3><table class="cmp"><thead><tr>${c.table.columns.map((x) => `<th scope="col">${e(x)}</th>`).join('')}</tr></thead><tbody>${c.table.rows.map((r) => `<tr><th scope="row">${e(r[0])}</th><td>${e(r[1])}</td><td>${e(r[2])}</td></tr>`).join('')}</tbody></table><span class="note">${e(c.table.note)}${src(c.table.sources)}</span><h3>See the difference</h3><div class="figs">${c.figures.map(one).join('')}</div><div class="two">${c.choose.map((o) => `<section><h3>Reach for the ${e(D.tools.find((t) => t.id === o.tool).part_number)} when</h3><ul>${items(o.when)}</ul></section>`).join('')}</div><span class="note">These picks are our judgment from the specs above, not a KNIPEX recommendation.</span></article></details>`,
+    `<details class="tool" id="${c.id}">${row(c.id, c.title, 'Which ferrule crimper to pick')}<article><p class="sum">${e(c.answer.text)}</p><h3>Side by side</h3><table class="cmp"><thead><tr>${c.table.columns.map((x) => `<th scope="col">${e(x)}</th>`).join('')}</tr></thead><tbody>${c.table.rows.map((r) => `<tr><th scope="row">${e(r[0])}</th><td>${e(r[1])}</td><td>${e(r[2])}</td></tr>`).join('')}</tbody></table><span class="note">${e(c.table.note)}${src(c.table.sources)}</span><h3>See the difference</h3><div class="figs">${c.figures.map(one).join('')}</div><div class="two">${c.choose.map((o) => `<section><h3>Reach for the ${e(D.tools.find((t) => t.id === o.tool).part_number)} when</h3><ul>${items(o.when)}</ul></section>`).join('')}</div><span class="note">These picks are our judgment from the specs above, not a KNIPEX recommendation.</span></article></details>`,
   threeD = `<h3>The crimp in 3D</h3><div id="crimp3d"><canvas role="img" aria-label="Animation: a stripped wire slides into a ferrule, the ferrule sits in the matching die, the jaws close, and the finished crimp comes out."></canvas><p class="cap3" aria-live="polite">Loading the animation.</p><div class="ctl"><button type="button" class="play">Play</button>${['Insert', 'Seat', 'Crimp', 'Check'].map((s, i) => `<button type="button" data-s="${i}">${s}</button>`).join('')}</div><span class="note">Drag sideways to turn it. Simplified, not to scale.</span></div>`,
   // Color swatches: every color word in a "visual" column gets a small drawing in that color
   cn = Object.keys(D.colors).sort((a, b) => b.length - a.length),
@@ -47,7 +53,7 @@ const D = await (await fetch('knipex-tools.json')).json(),
       ? `<h3>${e(t.title)}</h3><table><thead><tr>${t.columns.map((c) => `<th scope="col">${e(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map((r) => `<tr>${r.map((c, i) => `<td>${t.visual && t.visual[i] ? vis(t.visual[i], c) : e(c)}</td>`).join('')}</tr>`).join('')}</tbody></table><span class="note">${e(t.note)}${src(t.sources)}</span>`
       : '',
   ref = (r) =>
-    `<details class="tool" id="${r.id}"><summary><span class="pn">Reference</span><h3 class="tn">${e(r.title)}</h3></summary><article><p class="sum">${e(r.summary)}</p>${r.figures ? `<h3>See it</h3><div class="figs">${r.figures.map(one).join('')}</div>` : ''}${r.tables.map(tab).join('')}${sec('Good to know', r.points)}</article></details>`,
+    `<details class="tool" id="${r.id}">${row(r.id, r.title)}<article><p class="sum">${e(r.summary)}</p>${r.figures ? `<h3>See it</h3><div class="figs">${r.figures.map(one).join('')}</div>` : ''}${r.tables.map(tab).join('')}${sec('Good to know', r.points)}</article></details>`,
   refs = (g) => (g.references || []).map((i) => D.references.find((r) => r.id === i)),
   sec = (h, a, t = 'ul') => (a.length ? `<section><h3>${h}</h3><${t}>${items(a)}</${t}></section>` : '');
 const T_ = (id) => D.tools.find((t) => t.id === id),
@@ -58,19 +64,19 @@ document.getElementById('nav').innerHTML = D.groups
       `<a class="ng" href="#${g.id}">${e(g.title)}</a>` +
       g.tools
         .map(T_)
-        .map((t) => `<a href="#${t.id}"><b>${e(t.part_number)}</b>${e(t.name)}</a>`)
+        .map((t) => link(t.id, t.does, t.part_number))
         .join('') +
       cmps(g)
-        .map((c) => `<a href="#${c.id}"><b>Compare</b>${e(c.title)}</a>`)
+        .map((c) => link(c.id, 'Which ferrule crimper to pick', c.title.replace('?', '')))
         .join('') +
       refs(g)
-        .map((r) => `<a href="#${r.id}">${e(r.title)}</a>`)
+        .map((r) => link(r.id, r.title))
         .join(''),
   )
   .join('');
 const tool = (
   t,
-) => `<details class="tool" id="${t.id}"><summary><span class="pn">${e(t.part_number)}</span><h3 class="tn ${t.status === 'identified' ? '' : 'open'}">${e(t.name)}</h3></summary><article><p class="sum">${e(t.summary)}</p>
+) => `<details class="tool" id="${t.id}">${row(t.id, t.name, t.does, t.part_number)}<article><p class="sum">${e(t.summary)}</p>
 <div class="two">${sec('Use it for', t.use_for)}${sec('Not for', t.not_for)}</div>${t.id === 'knipex-97-72-180' ? threeD : ''}${figs(t)}${tab(t.size_table)}${sec(t.jobs ? 'Every time' : 'How to use it', t.steps, 'ol')}${jobs(t)}${t.videos ? `<h3>Watch it done</h3><ul>${t.videos.map((v) => `<li><a href="${e(v.url)}">${e(v.title)}</a><span class="note">${e(v.note)}</span></li>`).join('')}</ul>` : ''}
 <div class="two">${sec('Check your work', t.checks)}${sec('Common mistakes', t.mistakes)}</div>
 <h3>Specs</h3><dl>${t.facts.map((f) => `<div><dt>${e(f.label)}</dt><dd>${e(f.value)}${src(f.sources)}${f.note ? `<span class="note">${e(f.note)}</span>` : ''}</dd></div>`).join('')}</dl>${sec('Still unknown', t.unknowns)}</article></details>`;

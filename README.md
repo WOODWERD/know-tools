@@ -52,6 +52,7 @@ To work on it, run `npm run serve` and open http://localhost:8153. Run `npm test
 | `site/`                  | The page. This folder is what GitHub Pages publishes. |
 | `site/knipex-tools.json` | All the guides. Edit this to change the page.         |
 | `site/AGENTS.md`         | Rules and field guide for AI agents.                  |
+| `site/pics.js`           | One small picture per tool, comparison and reference. |
 | `site/figs.js`           | The drawings, keyed by the ids in the data.           |
 | `site/anim.js`           | The 3D ferrule crimp.                                 |
 | `test/`                  | Checks on the data, the drawings and the versions.    |
