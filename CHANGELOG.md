@@ -1,5 +1,9 @@
 # Changelog
 
+## x0.2.2
+
+- The All WOODWERD tools menu lists Know 3D Printing under Know it, in place of the Support-free library.
+
 ## x0.2.1
 
 - The list on the left goes by the job. Each entry has its own small drawing of the work, instead of the tool picture shown again beside it.
