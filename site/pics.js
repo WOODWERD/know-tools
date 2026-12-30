@@ -1,5 +1,5 @@
 // Copyright (C) 2026 WOODWERD LLC. SPDX-License-Identifier: AGPL-3.0-only
-// One small picture per tool, comparison and reference. Keys match their ids in the data.
+// Two pictures per tool, comparison and reference: the tool, and the work it does. Keys match their ids in the data.
 // Gold marks the part that does the work. Shapes are simplified and not to scale.
 const PIC = (() => {
   const RED = '#C9372C',
@@ -256,3 +256,91 @@ const PIC = (() => {
 })();
 // Decorative: the words beside each picture say the same thing
 const pic = (id) => (PIC[id] ? `<svg class="pic" viewBox="0 0 240 96" aria-hidden="true">${PIC[id]()}</svg>` : '');
+
+// The list on the left shows the work instead: what the wire, tie or part looks like when the job is done.
+// Drawn in the page's own ink, so they read in light and dark. Gold marks what the tool did.
+const JOB = (() => {
+  const l = (d, o = '') => `<path d="${d}" ${o}/>`,
+    g = (d) => l(d, 'class="g"'),
+    fill = (d, c = 'var(--accent)') => l(d, `style="fill:${c}"`),
+    dot = (x, y, r, c = 'none') => `<circle cx="${x}" cy="${y}" r="${r}" style="fill:${c}"/>`,
+    core = '#C98B4B';
+  return {
+    // Three die sizes to choose from
+    'knipex-97-72-180': () =>
+      l('M4 32H9A4 4 0 0 0 17 32H20A5.5 5.5 0 0 0 31 32H34') +
+      fill('M34 32A6 6 0 0 0 46 32Z') +
+      l('M4 32V42H46V32') +
+      g('M40 8V22M35 17L40 22L45 17'),
+    // A square crimp, pressed from four sides
+    'knipex-97-53-04': () =>
+      fill('M16 16H32V32H16Z') +
+      l('M24 3V11M20 8L24 12L28 8M24 45V37M20 40L24 36L28 40M3 24H11M8 20L12 24L8 28M45 24H37M40 20L36 24L40 28'),
+    'compare-ferrule-crimpers': () => l('M4 18H20V25A8 8 0 0 1 4 25Z') + l('M28 17H44V33H28Z') + g('M24 6V42'),
+    // Jaws holding a nut
+    'knipex-08-22-185-s01': () =>
+      l('M4 6H44V13L40 10L36 13L32 10L28 13L24 10L20 13L16 10L12 13L8 10L4 13Z') +
+      l('M4 42H44V35L40 38L36 35L32 38L28 35L24 38L20 35L16 38L12 35L8 38L4 35Z') +
+      fill('M17 16H31L37 24L31 32H17L11 24Z') +
+      dot(24, 24, 4, 'var(--ground)'),
+    // A part with its legs bent
+    'knipex-34-22-130-esd': () => l('M14 13H34V25H14Z') + l('M20 13V25M27 13V25') + g('M14 19H7V42M34 19H41V42'),
+    // A wire cut off flat
+    'knipex-78-61-125': () => l('M4 19H21V29H4Z') + l('M31 19H44V29H31Z', 'stroke-dasharray="3 3"') + g('M26 5V43'),
+    // A tie around a bundle, its tail trimmed
+    'knipex-78-61-150': () =>
+      dot(21, 29, 14) +
+      dot(16, 25, 4, core) +
+      dot(26, 25, 4, core) +
+      dot(21, 34, 4, core) +
+      l('M28 8H38V18H28Z', 'style="fill:var(--ground)"') +
+      g('M42 5V21'),
+    // Insulation off, copper showing
+    'knipex-12-52-195': () =>
+      l('M3 17H26V31H3Z') + l('M26 20H45M26 24H45M26 28H45', `style="stroke:${core}"`) + g('M27 9H42M37 5L42 9L37 13'),
+    // Jacket off a thick cable, three wires showing
+    'knipex-16-30-135-sb': () =>
+      l('M3 10H24V38H3Z') +
+      l('M24 16H45', 'style="stroke:#4C7FCB;stroke-width:5"') +
+      l('M24 24H45', 'style="stroke:#A8713C;stroke-width:5"') +
+      l('M24 32H45', 'style="stroke:#3E9E58;stroke-width:5"') +
+      g('M24 5V43'),
+    // A blade scoring a jacket
+    'knipex-16-20-50-sb': () => l('M4 32H44V43H4Z') + fill('M10 28L30 5H40V12L20 30Z') + g('M10 32H24'),
+    // A ring and a lanyard
+    'knipextend-clips': () =>
+      l('M4 18H18V30H4Z') + `<circle cx="27" cy="24" r="8" class="g"/>` + l('M35 24C40 24 38 10 45 8'),
+    'ref-ferrule-colors': () =>
+      ['#4C7FCB', '#D0453A', '#E3B02B']
+        .map(
+          (c, i) =>
+            fill(`M6 ${5 + i * 14}H16L20 ${8 + i * 14}V${12 + i * 14}L16 ${15 + i * 14}H6Z`, c) +
+            l(`M20 ${10 + i * 14}H42`),
+        )
+        .join(''),
+    'ref-wire-gauge': () => dot(7, 35, 3, core) + dot(18, 32, 6, core) + dot(36, 28, 10, core) + l('M3 40H46'),
+    'ref-house-circuits': () => l('M5 22L24 6L43 22M10 19V42H38V19') + fill('M26 17L18 29H24L22 38L31 26H25Z'),
+    'ref-wire-colors': () =>
+      [
+        ['#D0453A', 11],
+        ['#4C7FCB', 24],
+        ['#3E9E58', 37],
+      ]
+        .map(
+          ([c, y]) =>
+            l(`M4 ${y}H34`, `style="stroke:${c};stroke-width:7"`) + l(`M34 ${y}H45`, `style="stroke:${core}"`),
+        )
+        .join(''),
+    'ref-voltage-drop': () =>
+      l('M4 38V46M44 38V46M4 42H44') +
+      [
+        [11, 1],
+        [24, 0.45],
+        [37, 0.12],
+      ]
+        .map(([x, o]) => `<circle cx="${x}" cy="19" r="6" style="fill:var(--accent);fill-opacity:${o}"/>`)
+        .join('') +
+      l('M4 29H44'),
+  };
+})();
+const job = (id) => (JOB[id] ? `<svg class="jobicon" viewBox="0 0 48 48" aria-hidden="true">${JOB[id]()}</svg>` : '');

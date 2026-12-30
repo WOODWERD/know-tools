@@ -1,5 +1,11 @@
 # Changelog
 
+## x0.2.1
+
+- The list on the left goes by the job. Each entry has its own small drawing of the work, instead of the tool picture shown again beside it.
+- Know Tools sits under Know it, a new group in the All WOODWERD tools menu.
+- The menu no longer picks up double lines from this page's own list style.
+
 ## x0.2.0
 
 - New introduction: what the page is, how to use it, and where its facts come from.

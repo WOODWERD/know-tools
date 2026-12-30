@@ -64,8 +64,8 @@ aside {
 }
 #nav a:not(.ng) {
   display: grid;
-  grid-template-columns: 112px minmax(0, 1fr);
-  gap: 12px;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 14px;
   align-items: center;
   padding: 8px 0;
 }
@@ -197,8 +197,27 @@ aside {
     grid-template-rows: auto auto 1fr;
   }
 }
-#nav svg.pic [vector-effect] {
-  stroke-width: 1.1;
+.wrap svg.jobicon {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.jobicon .g {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+@media (min-width: 841px) {
+  /* The list beside it already says this */
+  .does:not(:last-child) {
+    display: none;
+  }
 }
 .intro p,
 .ask p {
@@ -277,12 +296,12 @@ article {
   padding-bottom: 10px;
   border-bottom: 1px solid var(--ink);
 }
-h3 {
+:where(.wrap) h3 {
   font-size: 14px;
   font-weight: 500;
   margin: 26px 0 8px;
 }
-h3::before {
+:where(.wrap) h3::before {
   content: '';
   display: inline-block;
   width: 14px;
@@ -301,26 +320,26 @@ h3::before {
   grid-template-columns: 1fr 1fr;
   gap: 0 32px;
 }
-ul,
-ol {
+:where(.wrap) ul,
+:where(.wrap) ol {
   margin: 0;
   padding: 0;
   list-style: none;
   border-top: 1.5px solid var(--ink);
 }
-li {
+:where(.wrap) li {
   padding: 9px 0;
   border-bottom: 1px solid var(--line);
 }
-ol {
+:where(.wrap) ol {
   counter-reset: n;
 }
-ol li {
+:where(.wrap) ol li {
   counter-increment: n;
   padding-left: 36px;
   position: relative;
 }
-ol li::before {
+:where(.wrap) ol li::before {
   content: counter(n);
   position: absolute;
   left: 4px;
@@ -329,24 +348,24 @@ ol li::before {
     monospace;
   color: var(--accent-text);
 }
-dl {
+:where(.wrap) dl {
   margin: 0;
   border-top: 1.5px solid var(--ink);
 }
-dl div {
+:where(.wrap) dl div {
   display: grid;
   grid-template-columns: 170px minmax(0, 1fr);
   gap: 16px;
   padding: 9px 0;
   border-bottom: 1px solid var(--line);
 }
-dt {
+:where(.wrap) dt {
   color: var(--soft);
 }
-dd {
+:where(.wrap) dd {
   margin: 0;
 }
-table {
+:where(.wrap) table {
   width: 100%;
   border-collapse: collapse;
   border-top: 1.5px solid var(--ink);
@@ -405,7 +424,7 @@ h3 + .job {
 .job[open] {
   padding-bottom: 26px;
 }
-h4 {
+:where(.wrap) h4 {
   font-size: 17px;
   font-weight: 500;
   margin: 0;

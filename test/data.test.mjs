@@ -56,11 +56,12 @@ test('every drawing the data names can be drawn', () => {
   for (const id of wanted) assert.match(draw(id, 'x'), /^<svg/, id);
 });
 
-test('every tool, comparison and reference has a picture, and every tool says what it does', () => {
-  const { PIC, pic } = new Function(`${file('site/pics.js')}; return { PIC, pic };`)();
+test('every tool, comparison and reference has both pictures, and every tool says what it does', () => {
+  const { PIC, pic, JOB, job } = new Function(`${file('site/pics.js')}; return { PIC, pic, JOB, job };`)();
   const ids = [...data.tools, ...data.comparisons, ...data.references].map((entry) => entry.id);
   assert.deepEqual(Object.keys(PIC).sort(), ids.sort());
-  for (const id of ids) assert.doesNotMatch(pic(id), /undefined|NaN/, id);
+  assert.deepEqual(Object.keys(JOB).sort(), ids.sort());
+  for (const id of ids) assert.doesNotMatch(pic(id) + job(id), /undefined|NaN/, id);
   for (const tool of data.tools) assert.ok(tool.does && tool.does.length <= 48, tool.id);
 });
 

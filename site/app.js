@@ -1,6 +1,6 @@
 // Copyright (C) 2026 WOODWERD LLC. SPDX-License-Identifier: AGPL-3.0-only
 // Draws the whole page from knipex-tools.json. Needs pics.js, figs.js and anim.js first.
-/* global N, fig, pic, startCrimp */
+/* global N, fig, pic, job, startCrimp */
 const D = await (await fetch('knipex-tools.json')).json(),
   e = (s) => String(s).replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';'),
   name = (k) =>
@@ -29,9 +29,9 @@ const D = await (await fetch('knipex-tools.json')).json(),
   // One closed row: the picture, what it is, what it does and its number
   row = (id, title, line, number = '') =>
     `<summary>${pic(id)}<span class="rt"><h3 class="tn">${e(title)}</h3>${line ? `<span class="does">${e(line)}</span>` : ''}${number ? `<span class="pn">${e(number)}</span>` : ''}</span></summary>`,
-  // The same in the list on the left, with what it does first
+  // The list on the left goes by the job: a drawing of the work, what it does, then the number
   link = (id, line, small = '') =>
-    `<a href="#${id}">${pic(id)}<span><b>${e(line)}</b>${small ? `<span class="pn">${e(small)}</span>` : ''}</span></a>`,
+    `<a href="#${id}">${job(id)}<span><b>${e(line)}</b>${small ? `<span class="pn">${e(small)}</span>` : ''}</span></a>`,
   cmp = (c) =>
     `<details class="tool" id="${c.id}">${row(c.id, c.title, 'Which ferrule crimper to pick')}<article><p class="sum">${e(c.answer.text)}</p><h3>Side by side</h3><table class="cmp"><thead><tr>${c.table.columns.map((x) => `<th scope="col">${e(x)}</th>`).join('')}</tr></thead><tbody>${c.table.rows.map((r) => `<tr><th scope="row">${e(r[0])}</th><td>${e(r[1])}</td><td>${e(r[2])}</td></tr>`).join('')}</tbody></table><span class="note">${e(c.table.note)}${src(c.table.sources)}</span><h3>See the difference</h3><div class="figs">${c.figures.map(one).join('')}</div><div class="two">${c.choose.map((o) => `<section><h3>Reach for the ${e(D.tools.find((t) => t.id === o.tool).part_number)} when</h3><ul>${items(o.when)}</ul></section>`).join('')}</div><span class="note">These picks are our judgment from the specs above, not a KNIPEX recommendation.</span></article></details>`,
   threeD = `<h3>The crimp in 3D</h3><div id="crimp3d"><canvas role="img" aria-label="Animation: a stripped wire slides into a ferrule, the ferrule sits in the matching die, the jaws close, and the finished crimp comes out."></canvas><p class="cap3" aria-live="polite">Loading the animation.</p><div class="ctl"><button type="button" class="play">Play</button>${['Insert', 'Seat', 'Crimp', 'Check'].map((s, i) => `<button type="button" data-s="${i}">${s}</button>`).join('')}</div><span class="note">Drag sideways to turn it. Simplified, not to scale.</span></div>`,
